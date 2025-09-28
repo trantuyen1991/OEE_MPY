@@ -1,0 +1,26 @@
+==== OEE API start Sun 09/28/2025 15:05:51.70 ====
+INFO:     Started server process [31508]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8080 (Press CTRL+C to quit)
+==== OEE API start Sun 09/28/2025 15:18:30.47 ====
+INFO:     Started server process [12632]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8080 (Press CTRL+C to quit)
+==== OEE API start Sun 09/28/2025 15:57:42.30 ====
+INFO:     Started server process [28568]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8080 (Press CTRL+C to quit)
+INFO:     127.0.0.1:58562 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58562 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58565 - "GET /docs HTTP/1.1" 200 OK
+2025-09-28 15:58:45,331 | INFO | oee.api | /oee/line start | line_id=105 gran=min include=gauges,linechart
+2025-09-28 15:58:45,334 | INFO | oee.api | window: 2025-09-28T11:58:45+07:00 \u2192 2025-09-28T15:58:45+07:00
+2025-09-28 15:58:45,335 | INFO | oee.queries | series SQL gran=min
+INFO:     127.0.0.1:58563 - "GET /oee/line/105?since_min=240&gran=min&limit=2000&include=gauges%2Clinechart HTTP/1.1" 200 OK
+2025-09-28 16:37:18,324 | INFO | oee.api | /oee/line start | line_id=105 gran=min include=gauges,linechart
+2025-09-28 16:37:18,324 | INFO | oee.api | window: 2025-09-23T03:17:18+07:00 \u2192 2025-09-28T16:37:18+07:00
+2025-09-28 16:37:18,325 | INFO | oee.queries | series SQL gran=min
+INFO:     192.168.58.6:61419 - "GET /oee/line/105?gran=min&since_min=8000 HTTP/1.1" 200 OK

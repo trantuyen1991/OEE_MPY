@@ -1,0 +1,115 @@
+(venv) PS E:\OneDrive\Z1000_Tran_The_Tuyen\003_Partner\00_Akzo\03_MPY_OEE\00_PythonSQL> python -m pytest -q
+...F..                                                                                                                                                                                                              [100%]
+======================================================================================================== FAILURES ========================================================================================================
+_____________________________________________________________________________________________ test_zeroize_metrics_linechart _____________________________________________________________________________________________
+
+client = <starlette.testclient.TestClient object at 0x00000251203F42F0>, monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000025121222030>
+
+    def test_zeroize_metrics_linechart(client: TestClient, monkeypatch):
+        from datetime import datetime
+        import pandas as pd
+    
+        # mock: 1 bucket không có dữ liệu & thiếu ideal_rate_per_min
+        def fake_series_only(sql: str, params):
+            sql_norm = " ".join(sql.split()).lower()
+            if "group by ts_bucket" in sql_norm:
+                return pd.DataFrame([{
+                    "ts_bucket": datetime(2025, 9, 28, 9, 0, 0),    
+                    "line_id": 105,
+                    "good": 0,
+                    "reject": 0,
+                    "runtime_sec": 0,
+                    "downtime_sec": 0,
+                    "ideal_rate_per_min": None,
+                }])
+            return pd.DataFrame([{
+                "line_id": 105, "good": 0, "reject": 0,
+                "runtime_sec": 0, "downtime_sec": 0,
+                "ideal_rate_per_min": None,
+            }])
+        monkeypatch.setattr("oee_api.db.query_df", fake_series_only)
+
+        r = client.get("/oee/line/105",
+                       params=dict(since_min=60, gran="min", include="linechart"))
+        assert r.status_code == 200
+        pt = r.json()["linechart"][0]
+
+        # luôn là số
+        for k in ("availability", "performance", "quality", "oee"):
+            assert isinstance(pt[k], (int, float))
+
+        # thiếu ideal_rate_per_min => performance & oee = 0.0
+>       assert float(pt["performance"]) == 0.0
+E       assert 60.0 == 0.0
+E        +  where 60.0 = float(60.0)
+
+tests\test_contract.py:160: AssertionError
+================================================================================================ short test summary info ================================================================================================= 
+FAILED tests/test_contract.py::test_zeroize_metrics_linechart - assert 60.0 == 0.0
+1 failed, 5 passed in 0.58s
+(venv) PS E:\OneDrive\Z1000_Tran_The_Tuyen\003_Partner\00_Akzo\03_MPY_OEE\00_PythonSQL> python -m pytest -q tests/test_contract.py::test_zeroize_metrics_linechart -vv
+================================================================================================== test session starts ===================================================================================================
+platform win32 -- Python 3.13.5, pytest-8.4.2, pluggy-1.6.0 -- E:\OneDrive\Z1000_Tran_The_Tuyen\003_Partner\00_Akzo\03_MPY_OEE\00_PythonSQL\venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: E:\OneDrive\Z1000_Tran_The_Tuyen\003_Partner\00_Akzo\03_MPY_OEE\00_PythonSQL
+configfile: pytest.ini
+plugins: anyio-4.11.0
+collected 1 item
+
+tests/test_contract.py::test_zeroize_metrics_linechart FAILED                                                                                                                                                       [100%]
+
+======================================================================================================== FAILURES ======================================================================================================== 
+_____________________________________________________________________________________________ test_zeroize_metrics_linechart _____________________________________________________________________________________________ 
+
+client = <starlette.testclient.TestClient object at 0x000001C4994CFCB0>, monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001C4995F02B0>
+
+    def test_zeroize_metrics_linechart(client: TestClient, monkeypatch):
+        from datetime import datetime
+        import pandas as pd
+
+        # mock: 1 bucket không có dữ liệu & thiếu ideal_rate_per_min
+        def fake_series_only(sql: str, params):
+            sql_norm = " ".join(sql.split()).lower()
+            if "group by ts_bucket" in sql_norm:
+                return pd.DataFrame([{
+                    "ts_bucket": datetime(2025, 9, 28, 9, 0, 0),
+                    "line_id": 105,
+                    "good": 0,
+                    "reject": 0,
+                    "runtime_sec": 0,
+                    "downtime_sec": 0,
+                    "ideal_rate_per_min": None,
+                }])
+            return pd.DataFrame([{
+                "line_id": 105, "good": 0, "reject": 0,
+                "runtime_sec": 0, "downtime_sec": 0,
+                "ideal_rate_per_min": None,
+            }])
+
+        monkeypatch.setattr("oee_api.db.query_df", fake_series_only)
+
+        r = client.get("/oee/line/105",
+                       params=dict(since_min=60, gran="min", include="linechart"))
+        assert r.status_code == 200
+        pt = r.json()["linechart"][0]
+
+        # luôn là số
+        for k in ("availability", "performance", "quality", "oee"):
+            assert isinstance(pt[k], (int, float))
+
+        # thiếu ideal_rate_per_min => performance & oee = 0.0
+>       assert float(pt["performance"]) == 0.0
+E       assert 30.0 == 0.0
+E        +  where 30.0 = float(30.0)
+
+tests\test_contract.py:160: AssertionError
+================================================================================================ short test summary info ================================================================================================= 
+FAILED tests/test_contract.py::test_zeroize_metrics_linechart - assert 30.0 == 0.0
+=================================================================================================== 1 failed in 0.51s ==================================================================================================== 
+(venv) PS E:\OneDrive\Z1000_Tran_The_Tuyen\003_Partner\00_Akzo\03_MPY_OEE\00_PythonSQL> print(r.json()["linechart"][0])
+At line:1 char:14
++ print(r.json()["linechart"][0])
++              ~
+An expression was expected after '('.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException   
+    + FullyQualifiedErrorId : ExpectedExpression
