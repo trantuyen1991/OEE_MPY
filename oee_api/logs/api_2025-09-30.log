@@ -1,0 +1,1133 @@
+==== OEE API start Tue 09/30/2025 11:35:15.38 ====
+INFO:     Started server process [12484]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8088 (Press CTRL+C to quit)
+2025-09-30 11:35:18,189 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 07:35:18 .. 2025-09-30 11:35:18 include=gauges,linechart,summaries
+2025-09-30 11:35:18,189 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 11:35:18,189 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+2025-09-30 11:35:18,189 | INFO | oee.queries | series SQL gran=min
+2025-09-30 11:35:18,227 | INFO | oee.queries | linechart points=180 (before normalize)
+2025-09-30 11:35:18,243 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=180
+INFO:     127.0.0.1:56838 - "GET /oee/line/105?scope=minute&since_min=240&from_ts=2025-09-26%2000%3A00%3A00&to_ts=2025-09-29%2000%3A00%3A00&include=gauges%2Clinechart%2Csummaries HTTP/1.1" 200 OK
+2025-09-30 11:35:43,017 | INFO | oee.api | /oee/line start | line_id=0 scope=Scope.week -> window 2025-09-29 00:00:00 .. 2025-09-30 11:35:43 include=gauges,linechart,summaries
+2025-09-30 11:35:43,017 | INFO | oee.utils | auto-bucket: range_sec=128143, limit=2000 -> bucket_sec=120
+2025-09-30 11:35:43,017 | INFO | oee.queries | series:auto gran, window=128143s, limit=2000 -> bucket_sec=120
+2025-09-30 11:35:43,017 | INFO | oee.queries | series SQL gran=week
+2025-09-30 11:35:43,056 | INFO | oee.queries | linechart points=604 (before normalize)
+2025-09-30 11:35:43,104 | INFO | oee.queries | CACHE SET key=('oee.v2', 0, 'week') size=604
+INFO:     127.0.0.1:56861 - "GET /oee/line/0?scope=week&since_min=240&from_ts=2025-09-26%2000%3A00%3A00&to_ts=2025-09-29%2000%3A00%3A00&include=gauges%2Clinechart%2Csummaries HTTP/1.1" 200 OK
+2025-09-30 11:36:31,935 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.week -> window 2025-09-29 00:00:00 .. 2025-09-30 11:36:31 include=gauges,linechart,summaries
+2025-09-30 11:36:31,935 | INFO | oee.utils | auto-bucket: range_sec=128191, limit=2000 -> bucket_sec=120
+2025-09-30 11:36:31,935 | INFO | oee.queries | series:auto gran, window=128191s, limit=2000 -> bucket_sec=120
+2025-09-30 11:36:31,935 | INFO | oee.queries | series SQL gran=week
+2025-09-30 11:36:31,967 | INFO | oee.queries | linechart points=604 (before normalize)
+2025-09-30 11:36:32,037 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'week') size=604
+INFO:     127.0.0.1:56906 - "GET /oee/line/105?scope=week&since_min=240&from_ts=2025-09-26%2000%3A00%3A00&to_ts=2025-09-29%2000%3A00%3A00&include=gauges%2Clinechart%2Csummaries HTTP/1.1" 200 OK
+INFO:     192.168.58.6:56919 - "GET /oee/line/105?scope=min HTTP/1.1" 422 Unprocessable Content
+INFO:     192.168.58.6:56919 - "GET /oee/line/105?scope=min HTTP/1.1" 422 Unprocessable Content
+2025-09-30 11:37:00,734 | INFO | oee.api | /oee/line start | line_id=0 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 11:37:00 include=gauges,linechart
+2025-09-30 11:37:00,734 | INFO | oee.utils | auto-bucket: range_sec=41820, limit=2000 -> bucket_sec=60
+2025-09-30 11:37:00,734 | INFO | oee.queries | series:auto gran, window=41820s, limit=2000 -> bucket_sec=60
+2025-09-30 11:37:00,734 | INFO | oee.queries | series SQL gran=day
+2025-09-30 11:37:00,744 | INFO | oee.queries | linechart points=182 (before normalize)
+2025-09-30 11:37:00,759 | INFO | oee.queries | CACHE SET key=('oee.v2', 0, 'day') size=182
+INFO:     192.168.58.6:56925 - "GET /oee/line/0?scope=day HTTP/1.1" 200 OK
+2025-09-30 11:37:04,919 | INFO | oee.api | /oee/line start | line_id=0 scope=Scope.week -> window 2025-09-29 00:00:00 .. 2025-09-30 11:37:04 include=gauges,linechart
+2025-09-30 11:37:04,919 | INFO | oee.utils | auto-bucket: range_sec=128224, limit=2000 -> bucket_sec=120
+2025-09-30 11:37:04,919 | INFO | oee.queries | series:auto gran, window=128224s, limit=2000 -> bucket_sec=120
+2025-09-30 11:37:04,919 | INFO | oee.queries | series SQL gran=week
+2025-09-30 11:37:04,955 | INFO | oee.queries | linechart points=605 (before normalize)
+2025-09-30 11:37:05,000 | INFO | oee.queries | CACHE SET key=('oee.v2', 0, 'week') size=605
+INFO:     192.168.58.6:56925 - "GET /oee/line/0?scope=week HTTP/1.1" 200 OK
+2025-09-30 11:37:08,230 | INFO | oee.api | /oee/line start | line_id=0 scope=Scope.month -> window 2025-09-01 00:00:00 .. 2025-09-30 11:37:08 include=gauges,linechart
+2025-09-30 11:37:08,231 | INFO | oee.utils | auto-bucket: range_sec=2547428, limit=2000 -> bucket_sec=1320
+2025-09-30 11:37:08,231 | INFO | oee.queries | series:auto gran, window=2547428s, limit=2000 -> bucket_sec=1320
+2025-09-30 11:37:08,231 | INFO | oee.queries | series SQL gran=month
+2025-09-30 11:37:08,265 | INFO | oee.queries | linechart points=206 (before normalize)
+2025-09-30 11:37:08,282 | INFO | oee.queries | CACHE SET key=('oee.v2', 0, 'month') size=206
+INFO:     192.168.58.6:56925 - "GET /oee/line/0?scope=month HTTP/1.1" 200 OK
+2025-09-30 11:37:11,546 | INFO | oee.api | /oee/line start | line_id=0 scope=Scope.quarter -> window 2025-07-01 00:00:00 .. 2025-09-30 11:37:11 include=gauges,linechart
+2025-09-30 11:37:11,546 | INFO | oee.utils | auto-bucket: range_sec=7904231, limit=2000 -> bucket_sec=3960
+2025-09-30 11:37:11,547 | INFO | oee.queries | series:auto gran, window=7904231s, limit=2000 -> bucket_sec=3960
+2025-09-30 11:37:11,547 | INFO | oee.queries | series SQL gran=quarter
+2025-09-30 11:37:11,580 | INFO | oee.queries | linechart points=72 (before normalize)
+2025-09-30 11:37:11,592 | INFO | oee.queries | CACHE SET key=('oee.v2', 0, 'quarter') size=72
+INFO:     192.168.58.6:56925 - "GET /oee/line/0?scope=quarter HTTP/1.1" 200 OK
+2025-09-30 11:37:14,794 | INFO | oee.api | /oee/line start | line_id=0 scope=Scope.year -> window 2025-01-01 00:00:00 .. 2025-09-30 11:37:14 include=gauges,linechart
+2025-09-30 11:37:14,794 | INFO | oee.utils | auto-bucket: range_sec=23542634, limit=2000 -> bucket_sec=11820
+2025-09-30 11:37:14,794 | INFO | oee.queries | series:auto gran, window=23542634s, limit=2000 -> bucket_sec=11820
+2025-09-30 11:37:14,794 | INFO | oee.queries | series SQL gran=year
+2025-09-30 11:37:14,826 | INFO | oee.queries | linechart points=30 (before normalize)
+2025-09-30 11:37:14,830 | INFO | oee.queries | CACHE SET key=('oee.v2', 0, 'year') size=30
+INFO:     192.168.58.6:56925 - "GET /oee/line/0?scope=year HTTP/1.1" 200 OK
+2025-09-30 11:37:18,482 | INFO | oee.api | /oee/line start | line_id=0 scope=Scope.between -> window 2025-09-28 00:00:00 .. 2025-09-30 08:59:00 include=gauges,linechart
+2025-09-30 11:37:18,482 | INFO | oee.utils | auto-bucket: range_sec=205140, limit=2000 -> bucket_sec=120
+2025-09-30 11:37:18,482 | INFO | oee.queries | series:auto gran, window=205140s, limit=2000 -> bucket_sec=120
+2025-09-30 11:37:18,482 | INFO | oee.queries | series SQL gran=min
+2025-09-30 11:37:18,522 | INFO | oee.queries | linechart points=951 (before normalize)
+2025-09-30 11:37:18,591 | INFO | oee.queries | CACHE SET key=('oee.v2', 0, 'min') size=951
+INFO:     192.168.58.6:56925 - "GET /oee/line/0?scope=between&from_ts=2025-09-28T00:00&to_ts=2025-09-30T08:59 HTTP/1.1" 200 OK
+2025-09-30 11:37:23,046 | INFO | oee.api | /oee/line start | line_id=104 scope=Scope.between -> window 2025-09-28 00:00:00 .. 2025-09-30 08:59:00 include=gauges,linechart
+2025-09-30 11:37:23,046 | INFO | oee.utils | auto-bucket: range_sec=205140, limit=2000 -> bucket_sec=120
+2025-09-30 11:37:23,046 | INFO | oee.queries | series:auto gran, window=205140s, limit=2000 -> bucket_sec=120
+2025-09-30 11:37:23,046 | INFO | oee.queries | series SQL gran=min
+2025-09-30 11:37:23,164 | INFO | oee.queries | linechart points=885 (before normalize)
+2025-09-30 11:37:23,229 | INFO | oee.queries | CACHE SET key=('oee.v2', 104, 'min') size=885
+INFO:     192.168.58.6:56925 - "GET /oee/line/104?scope=between&from_ts=2025-09-28T00:00&to_ts=2025-09-30T08:59 HTTP/1.1" 200 OK
+2025-09-30 11:37:27,421 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.between -> window 2025-09-28 00:00:00 .. 2025-09-30 08:59:00 include=gauges,linechart
+2025-09-30 11:37:27,421 | INFO | oee.utils | auto-bucket: range_sec=205140, limit=2000 -> bucket_sec=120
+2025-09-30 11:37:27,421 | INFO | oee.queries | series:auto gran, window=205140s, limit=2000 -> bucket_sec=120
+2025-09-30 11:37:27,421 | INFO | oee.queries | series SQL gran=min
+2025-09-30 11:37:27,548 | INFO | oee.queries | linechart points=951 (before normalize)
+2025-09-30 11:37:27,619 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=951
+INFO:     192.168.58.6:56925 - "GET /oee/line/105?scope=between&from_ts=2025-09-28T00:00&to_ts=2025-09-30T08:59 HTTP/1.1" 200 OK
+INFO:     192.168.58.6:61058 - "GET /oee/line/105?scope=min HTTP/1.1" 422 Unprocessable Content
+INFO:     192.168.58.6:61058 - "GET /oee/line/0?scope=min HTTP/1.1" 422 Unprocessable Content
+INFO:     192.168.58.6:62363 - "GET /oee/line/0?scope=min HTTP/1.1" 422 Unprocessable Content
+2025-09-30 13:54:29,388 | INFO | oee.api | /oee/line start | line_id=0 scope=Scope.minute -> window 2025-09-30 09:54:29 .. 2025-09-30 13:54:29 include=gauges,linechart
+2025-09-30 13:54:29,390 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 13:54:29,390 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+2025-09-30 13:54:29,393 | INFO | oee.queries | series SQL gran=min
+2025-09-30 13:54:29,471 | INFO | oee.queries | linechart points=238 (before normalize)
+2025-09-30 13:54:29,497 | INFO | oee.queries | CACHE SET key=('oee.v2', 0, 'min') size=238
+INFO:     192.168.58.6:62454 - "GET /oee/line/0?scope=minute HTTP/1.1" 200 OK
+2025-09-30 13:54:44,917 | INFO | oee.api | /oee/line start | line_id=0 scope=Scope.minute -> window 2025-09-30 09:54:44 .. 2025-09-30 13:54:44 include=gauges,linechart
+2025-09-30 13:54:44,917 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 13:54:44,917 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+2025-09-30 13:54:44,917 | INFO | oee.queries | series SQL gran=min
+2025-09-30 13:54:44,930 | INFO | oee.queries | linechart points=239 (before normalize)
+2025-09-30 13:54:44,956 | INFO | oee.queries | CACHE SET key=('oee.v2', 0, 'min') size=239
+INFO:     192.168.58.6:62482 - "GET /oee/line/0?scope=minute HTTP/1.1" 200 OK
+2025-09-30 13:55:21,121 | INFO | oee.api | /oee/line start | line_id=0 scope=Scope.minute -> window 2025-09-30 09:55:21 .. 2025-09-30 13:55:21 include=gauges,linechart
+2025-09-30 13:55:21,121 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 13:55:21,121 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+2025-09-30 13:55:21,122 | INFO | oee.queries | series SQL gran=min
+2025-09-30 13:55:21,135 | INFO | oee.queries | linechart points=238 (before normalize)
+2025-09-30 13:55:21,159 | INFO | oee.queries | CACHE SET key=('oee.v2', 0, 'min') size=238
+INFO:     192.168.58.6:62524 - "GET /oee/line/0?scope=minute HTTP/1.1" 200 OK
+2025-09-30 13:58:37,961 | INFO | oee.api | /oee/line start | line_id=0 scope=Scope.minute -> window 2025-09-30 09:58:37 .. 2025-09-30 13:58:37 include=gauges,linechart
+2025-09-30 13:58:37,961 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 13:58:37,961 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+2025-09-30 13:58:37,961 | INFO | oee.queries | series SQL gran=min
+2025-09-30 13:58:37,976 | INFO | oee.queries | linechart points=239 (before normalize)
+2025-09-30 13:58:38,001 | INFO | oee.queries | CACHE SET key=('oee.v2', 0, 'min') size=239
+INFO:     192.168.58.6:62767 - "GET /oee/line/0?scope=minute HTTP/1.1" 200 OK
+2025-09-30 14:05:28,623 | INFO | oee.api | /oee/line start | line_id=0 scope=Scope.minute -> window 2025-09-30 10:05:28 .. 2025-09-30 14:05:28 include=gauges,linechart
+2025-09-30 14:05:28,623 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 14:05:28,623 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+2025-09-30 14:05:28,624 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:05:28,638 | INFO | oee.queries | linechart points=238 (before normalize)
+2025-09-30 14:05:28,658 | INFO | oee.queries | CACHE SET key=('oee.v2', 0, 'min') size=238
+INFO:     192.168.58.6:63206 - "GET /oee/line/0?scope=minute&since_min=240 HTTP/1.1" 200 OK
+2025-09-30 14:06:00,760 | INFO | oee.api | /oee/line start | line_id=0 scope=Scope.minute -> window 2025-09-30 10:06:00 .. 2025-09-30 14:06:00 include=gauges,linechart,summaries
+2025-09-30 14:06:00,760 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 14:06:00,761 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+2025-09-30 14:06:00,761 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:06:00,773 | INFO | oee.queries | linechart points=239 (before normalize)
+2025-09-30 14:06:00,792 | INFO | oee.queries | CACHE SET key=('oee.v2', 0, 'min') size=239
+INFO:     127.0.0.1:63250 - "GET /oee/line/0?scope=minute&since_min=240&from_ts=2025-09-26%2000%3A00%3A00&to_ts=2025-09-29%2000%3A00%3A00&include=gauges%2Clinechart%2Csummaries HTTP/1.1" 200 OK
+2025-09-30 14:06:29,362 | INFO | oee.api | /oee/line start | line_id=0 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:06:29 include=gauges,linechart,summaries
+2025-09-30 14:06:29,362 | INFO | oee.utils | auto-bucket: range_sec=50789, limit=2000 -> bucket_sec=60
+2025-09-30 14:06:29,362 | INFO | oee.queries | series:auto gran, window=50789s, limit=2000 -> bucket_sec=60
+2025-09-30 14:06:29,362 | INFO | oee.queries | series SQL gran=day
+2025-09-30 14:06:29,378 | INFO | oee.queries | linechart points=330 (before normalize)
+2025-09-30 14:06:29,417 | INFO | oee.queries | CACHE SET key=('oee.v2', 0, 'day') size=330
+INFO:     127.0.0.1:63280 - "GET /oee/line/0?scope=day&since_min=240&from_ts=2025-09-26%2000%3A00%3A00&to_ts=2025-09-29%2000%3A00%3A00&include=gauges%2Clinechart%2Csummaries HTTP/1.1" 200 OK
+2025-09-30 14:06:44,968 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 10:06:44 .. 2025-09-30 14:06:44 include=gauges,linechart,summaries
+2025-09-30 14:06:44,968 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 14:06:44,968 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+2025-09-30 14:06:44,968 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:06:45,012 | INFO | oee.queries | linechart points=239 (before normalize)
+2025-09-30 14:06:45,032 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=239
+INFO:     127.0.0.1:63302 - "GET /oee/line/105?scope=minute&since_min=240&from_ts=2025-09-26%2000%3A00%3A00&to_ts=2025-09-29%2000%3A00%3A00&include=gauges%2Clinechart%2Csummaries HTTP/1.1" 200 OK
+2025-09-30 14:07:01,956 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 10:07:01 .. 2025-09-30 14:07:01 include=gauges,linechart
+2025-09-30 14:07:01,956 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 14:07:01,956 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+2025-09-30 14:07:01,956 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:07:01,995 | INFO | oee.queries | linechart points=238 (before normalize)
+2025-09-30 14:07:02,015 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=238
+INFO:     192.168.58.6:63328 - "GET /oee/line/105?scope=minute&since_min=240 HTTP/1.1" 200 OK
+2025-09-30 14:10:01,976 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 10:10:01 .. 2025-09-30 14:10:01 include=gauges,linechart
+2025-09-30 14:10:01,976 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 14:10:01,976 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+2025-09-30 14:10:01,977 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:10:02,018 | INFO | oee.queries | linechart points=238 (before normalize)
+2025-09-30 14:10:02,039 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=238
+INFO:     192.168.58.6:63532 - "GET /oee/line/105?scope=minute&since_min=240 HTTP/1.1" 200 OK
+2025-09-30 14:11:07,352 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 10:11:07 .. 2025-09-30 14:11:07 include=gauges,linechart
+2025-09-30 14:11:07,352 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 14:11:07,352 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+2025-09-30 14:11:07,352 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:11:07,511 | INFO | oee.queries | linechart points=238 (before normalize)
+2025-09-30 14:11:07,538 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=238
+INFO:     192.168.58.6:63611 - "GET /oee/line/105?scope=minute&since_min=240 HTTP/1.1" 200 OK
+2025-09-30 14:12:07,346 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 10:12:07 .. 2025-09-30 14:12:07 include=gauges,linechart
+2025-09-30 14:12:07,347 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 14:12:07,347 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+2025-09-30 14:12:07,347 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:12:07,386 | INFO | oee.queries | linechart points=238 (before normalize)
+2025-09-30 14:12:07,406 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=238
+INFO:     192.168.58.6:63672 - "GET /oee/line/105?scope=minute&since_min=240 HTTP/1.1" 200 OK
+2025-09-30 14:13:07,346 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 10:13:07 .. 2025-09-30 14:13:07 include=gauges,linechart
+2025-09-30 14:13:07,346 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 14:13:07,346 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+2025-09-30 14:13:07,346 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:13:07,392 | INFO | oee.queries | linechart points=238 (before normalize)
+2025-09-30 14:13:07,411 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=238
+INFO:     192.168.58.6:63745 - "GET /oee/line/105?scope=minute&since_min=240 HTTP/1.1" 200 OK
+2025-09-30 14:13:49,907 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 10:13:49 .. 2025-09-30 14:13:49 include=gauges,linechart
+2025-09-30 14:13:49,908 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 14:13:49,908 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+2025-09-30 14:13:49,908 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:13:49,952 | INFO | oee.queries | linechart points=239 (before normalize)
+2025-09-30 14:13:49,977 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=239
+INFO:     192.168.58.6:63799 - "GET /oee/line/105?scope=minute&since_min=240 HTTP/1.1" 200 OK
+2025-09-30 14:14:49,888 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 10:14:49 .. 2025-09-30 14:14:49 include=gauges,linechart
+2025-09-30 14:14:49,888 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 14:14:49,888 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+2025-09-30 14:14:49,889 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:14:49,924 | INFO | oee.queries | linechart points=239 (before normalize)
+2025-09-30 14:14:49,944 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=239
+INFO:     192.168.58.6:63867 - "GET /oee/line/105?scope=minute&since_min=240 HTTP/1.1" 200 OK
+2025-09-30 14:15:49,889 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 10:15:49 .. 2025-09-30 14:15:49 include=gauges,linechart
+2025-09-30 14:15:49,889 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 14:15:49,889 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+2025-09-30 14:15:49,889 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:15:49,927 | INFO | oee.queries | linechart points=239 (before normalize)
+2025-09-30 14:15:49,946 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=239
+INFO:     192.168.58.6:63929 - "GET /oee/line/105?scope=minute&since_min=240 HTTP/1.1" 200 OK
+2025-09-30 14:16:49,888 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 10:16:49 .. 2025-09-30 14:16:49 include=gauges,linechart
+2025-09-30 14:16:49,888 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 14:16:49,888 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+2025-09-30 14:16:49,888 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:16:49,924 | INFO | oee.queries | linechart points=239 (before normalize)
+2025-09-30 14:16:49,943 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=239
+INFO:     192.168.58.6:63993 - "GET /oee/line/105?scope=minute&since_min=240 HTTP/1.1" 200 OK
+==== OEE API start Tue 09/30/2025 14:31:06.51 ====
+INFO:     Started server process [26452]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8088 (Press CTRL+C to quit)
+2025-09-30 14:31:10,706 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 10:31:10 .. 2025-09-30 14:31:10 include=gauges,linechart
+2025-09-30 14:31:10,706 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 14:31:10,706 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+2025-09-30 14:31:10,706 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:31:10,765 | INFO | oee.queries | linechart points=238 (before normalize)
+2025-09-30 14:31:10,789 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=238
+INFO:     192.168.58.6:65202 - "GET /oee/line/105?scope=minute&since_min=240 HTTP/1.1" 200 OK
+2025-09-30 14:31:42,823 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 10:31:42 .. 2025-09-30 14:31:42 include=gauges,linechart
+2025-09-30 14:31:42,823 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 14:31:42,823 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+2025-09-30 14:31:42,823 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:31:42,873 | INFO | oee.queries | linechart points=239 (before normalize)
+2025-09-30 14:31:42,897 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=239
+INFO:     192.168.58.6:65245 - "GET /oee/line/105?scope=minute&since_min=240 HTTP/1.1" 200 OK
+2025-09-30 14:44:36,962 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 10:44:36 .. 2025-09-30 14:44:36 include=gauges,linechart
+2025-09-30 14:44:36,962 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 14:44:36,962 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+2025-09-30 14:44:36,962 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:44:37,018 | INFO | oee.queries | linechart points=239 (before normalize)
+2025-09-30 14:44:37,041 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=239
+INFO:     192.168.58.6:1581 - "GET /oee/line/105?scope=minute&since_min=240 HTTP/1.1" 200 OK
+2025-09-30 14:44:40,628 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 10:44:40 .. 2025-09-30 14:44:40 include=gauges,linechart
+2025-09-30 14:44:40,628 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 14:44:40,628 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+2025-09-30 14:44:40,628 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:44:40,666 | INFO | oee.queries | linechart points=239 (before normalize)
+2025-09-30 14:44:40,686 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=239
+INFO:     192.168.58.6:1585 - "GET /oee/line/105?scope=minute&since_min=240 HTTP/1.1" 200 OK
+2025-09-30 14:44:40,689 | INFO | oee.api | /oee/line start | line_id=0 scope=Scope.minute -> window 2025-09-30 10:44:40 .. 2025-09-30 14:44:40 include=gauges,linechart
+2025-09-30 14:44:40,689 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 14:44:40,689 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+2025-09-30 14:44:40,689 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:44:40,702 | INFO | oee.queries | linechart points=239 (before normalize)
+2025-09-30 14:44:40,722 | INFO | oee.queries | CACHE SET key=('oee.v2', 0, 'min') size=239
+INFO:     192.168.58.6:1586 - "GET /oee/line/0?scope=minute HTTP/1.1" 200 OK
+2025-09-30 14:44:40,725 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 10:44:40 .. 2025-09-30 14:44:40 include=gauges,linechart
+2025-09-30 14:44:40,725 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 14:44:40,725 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1585 - "GET /oee/line/105?scope=minute&since_min=240 HTTP/1.1" 200 OK
+2025-09-30 14:44:40,729 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 10:44:40 .. 2025-09-30 14:44:40 include=gauges,linechart
+2025-09-30 14:44:40,729 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 14:44:40,729 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1586 - "GET /oee/line/105?scope=minute&since_min=240 HTTP/1.1" 200 OK
+2025-09-30 14:44:40,735 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 10:44:40 .. 2025-09-30 14:44:40 include=gauges,linechart
+2025-09-30 14:44:40,735 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 14:44:40,735 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1585 - "GET /oee/line/105?scope=minute&since_min=240 HTTP/1.1" 200 OK
+2025-09-30 14:44:41,654 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 10:44:41 .. 2025-09-30 14:44:41 include=gauges,linechart
+2025-09-30 14:44:41,654 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 14:44:41,654 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1585 - "GET /oee/line/105?scope=minute&since_min=240 HTTP/1.1" 200 OK
+2025-09-30 14:44:41,658 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 10:44:41 .. 2025-09-30 14:44:41 include=gauges,linechart
+2025-09-30 14:44:41,659 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 14:44:41,659 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1586 - "GET /oee/line/105?scope=minute&since_min=240 HTTP/1.1" 200 OK
+2025-09-30 14:44:41,664 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 10:44:41 .. 2025-09-30 14:44:41 include=gauges,linechart
+2025-09-30 14:44:41,664 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 14:44:41,665 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1586 - "GET /oee/line/105?scope=minute&since_min=240 HTTP/1.1" 200 OK
+2025-09-30 14:44:41,668 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 10:44:41 .. 2025-09-30 14:44:41 include=gauges,linechart
+2025-09-30 14:44:41,668 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 14:44:41,668 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1585 - "GET /oee/line/105?scope=minute&since_min=240 HTTP/1.1" 200 OK
+2025-09-30 14:44:41,689 | INFO | oee.api | /oee/line start | line_id=0 scope=Scope.minute -> window 2025-09-30 10:44:41 .. 2025-09-30 14:44:41 include=gauges,linechart
+2025-09-30 14:44:41,690 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 14:44:41,690 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1585 - "GET /oee/line/0?scope=minute&since_min=240 HTTP/1.1" 200 OK
+2025-09-30 14:44:58,232 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:44:58 include=gauges,linechart
+2025-09-30 14:44:58,232 | INFO | oee.utils | auto-bucket: range_sec=53098, limit=2000 -> bucket_sec=60
+2025-09-30 14:44:58,232 | INFO | oee.queries | series:auto gran, window=53098s, limit=2000 -> bucket_sec=60
+2025-09-30 14:44:58,232 | INFO | oee.queries | series SQL gran=day
+2025-09-30 14:44:58,249 | INFO | oee.queries | linechart points=369 (before normalize)
+2025-09-30 14:44:58,277 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'day') size=369
+INFO:     192.168.58.6:1607 - "GET /oee/line/105?scope=day HTTP/1.1" 200 OK
+2025-09-30 14:44:58,283 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:44:58 include=gauges,linechart
+2025-09-30 14:44:58,283 | INFO | oee.utils | auto-bucket: range_sec=53098, limit=2000 -> bucket_sec=60
+2025-09-30 14:44:58,283 | INFO | oee.queries | series:auto gran, window=53098s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1607 - "GET /oee/line/105?scope=day HTTP/1.1" 200 OK
+2025-09-30 14:44:58,288 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:44:58 include=gauges,linechart
+2025-09-30 14:44:58,288 | INFO | oee.utils | auto-bucket: range_sec=53098, limit=2000 -> bucket_sec=60
+2025-09-30 14:44:58,288 | INFO | oee.queries | series:auto gran, window=53098s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1607 - "GET /oee/line/105?scope=day HTTP/1.1" 200 OK
+2025-09-30 14:44:58,294 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:44:58 include=gauges,linechart
+2025-09-30 14:44:58,294 | INFO | oee.utils | auto-bucket: range_sec=53098, limit=2000 -> bucket_sec=60
+2025-09-30 14:44:58,294 | INFO | oee.queries | series:auto gran, window=53098s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1607 - "GET /oee/line/105?scope=day HTTP/1.1" 200 OK
+2025-09-30 14:44:58,299 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:44:58 include=gauges,linechart
+2025-09-30 14:44:58,299 | INFO | oee.utils | auto-bucket: range_sec=53098, limit=2000 -> bucket_sec=60
+2025-09-30 14:44:58,299 | INFO | oee.queries | series:auto gran, window=53098s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1608 - "GET /oee/line/105?scope=day HTTP/1.1" 200 OK
+2025-09-30 14:45:13,043 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.month -> window 2025-09-01 00:00:00 .. 2025-09-30 14:45:13 include=gauges,linechart
+2025-09-30 14:45:13,043 | INFO | oee.utils | auto-bucket: range_sec=2558713, limit=2000 -> bucket_sec=1320
+2025-09-30 14:45:13,043 | INFO | oee.queries | series:auto gran, window=2558713s, limit=2000 -> bucket_sec=1320
+2025-09-30 14:45:13,043 | INFO | oee.queries | series SQL gran=month
+2025-09-30 14:45:13,092 | INFO | oee.queries | linechart points=215 (before normalize)
+2025-09-30 14:45:13,109 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'month') size=215
+INFO:     192.168.58.6:1622 - "GET /oee/line/105?scope=month HTTP/1.1" 200 OK
+2025-09-30 14:45:13,113 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.month -> window 2025-09-01 00:00:00 .. 2025-09-30 14:45:13 include=gauges,linechart
+2025-09-30 14:45:13,113 | INFO | oee.utils | auto-bucket: range_sec=2558713, limit=2000 -> bucket_sec=1320
+2025-09-30 14:45:13,113 | INFO | oee.queries | series:auto gran, window=2558713s, limit=2000 -> bucket_sec=1320
+INFO:     192.168.58.6:1622 - "GET /oee/line/105?scope=month HTTP/1.1" 200 OK
+2025-09-30 14:45:13,116 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.month -> window 2025-09-01 00:00:00 .. 2025-09-30 14:45:13 include=gauges,linechart
+2025-09-30 14:45:13,116 | INFO | oee.utils | auto-bucket: range_sec=2558713, limit=2000 -> bucket_sec=1320
+2025-09-30 14:45:13,116 | INFO | oee.queries | series:auto gran, window=2558713s, limit=2000 -> bucket_sec=1320
+INFO:     192.168.58.6:1622 - "GET /oee/line/105?scope=month HTTP/1.1" 200 OK
+2025-09-30 14:45:13,120 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.month -> window 2025-09-01 00:00:00 .. 2025-09-30 14:45:13 include=gauges,linechart
+2025-09-30 14:45:13,120 | INFO | oee.utils | auto-bucket: range_sec=2558713, limit=2000 -> bucket_sec=1320
+2025-09-30 14:45:13,120 | INFO | oee.queries | series:auto gran, window=2558713s, limit=2000 -> bucket_sec=1320
+INFO:     192.168.58.6:1623 - "GET /oee/line/105?scope=month HTTP/1.1" 200 OK
+2025-09-30 14:45:13,124 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.month -> window 2025-09-01 00:00:00 .. 2025-09-30 14:45:13 include=gauges,linechart
+2025-09-30 14:45:13,124 | INFO | oee.utils | auto-bucket: range_sec=2558713, limit=2000 -> bucket_sec=1320
+2025-09-30 14:45:13,124 | INFO | oee.queries | series:auto gran, window=2558713s, limit=2000 -> bucket_sec=1320
+INFO:     192.168.58.6:1622 - "GET /oee/line/105?scope=month HTTP/1.1" 200 OK
+2025-09-30 14:45:21,294 | INFO | oee.api | /oee/line start | line_id=0 scope=Scope.month -> window 2025-09-01 00:00:00 .. 2025-09-30 14:45:21 include=gauges,linechart
+2025-09-30 14:45:21,294 | INFO | oee.utils | auto-bucket: range_sec=2558721, limit=2000 -> bucket_sec=1320
+2025-09-30 14:45:21,294 | INFO | oee.queries | series:auto gran, window=2558721s, limit=2000 -> bucket_sec=1320
+2025-09-30 14:45:21,294 | INFO | oee.queries | series SQL gran=month
+2025-09-30 14:45:21,332 | INFO | oee.queries | linechart points=215 (before normalize)
+2025-09-30 14:45:21,350 | INFO | oee.queries | CACHE SET key=('oee.v2', 0, 'month') size=215
+INFO:     192.168.58.6:1631 - "GET /oee/line/0?scope=month HTTP/1.1" 200 OK
+2025-09-30 14:45:21,353 | INFO | oee.api | /oee/line start | line_id=0 scope=Scope.month -> window 2025-09-01 00:00:00 .. 2025-09-30 14:45:21 include=gauges,linechart
+2025-09-30 14:45:21,353 | INFO | oee.utils | auto-bucket: range_sec=2558721, limit=2000 -> bucket_sec=1320
+2025-09-30 14:45:21,353 | INFO | oee.queries | series:auto gran, window=2558721s, limit=2000 -> bucket_sec=1320
+INFO:     192.168.58.6:1631 - "GET /oee/line/0?scope=month HTTP/1.1" 200 OK
+2025-09-30 14:45:21,357 | INFO | oee.api | /oee/line start | line_id=0 scope=Scope.month -> window 2025-09-01 00:00:00 .. 2025-09-30 14:45:21 include=gauges,linechart
+2025-09-30 14:45:21,357 | INFO | oee.utils | auto-bucket: range_sec=2558721, limit=2000 -> bucket_sec=1320
+2025-09-30 14:45:21,357 | INFO | oee.queries | series:auto gran, window=2558721s, limit=2000 -> bucket_sec=1320
+INFO:     192.168.58.6:1631 - "GET /oee/line/0?scope=month HTTP/1.1" 200 OK
+2025-09-30 14:45:21,360 | INFO | oee.api | /oee/line start | line_id=0 scope=Scope.month -> window 2025-09-01 00:00:00 .. 2025-09-30 14:45:21 include=gauges,linechart
+2025-09-30 14:45:21,361 | INFO | oee.utils | auto-bucket: range_sec=2558721, limit=2000 -> bucket_sec=1320
+2025-09-30 14:45:21,361 | INFO | oee.queries | series:auto gran, window=2558721s, limit=2000 -> bucket_sec=1320
+INFO:     192.168.58.6:1632 - "GET /oee/line/0?scope=month HTTP/1.1" 200 OK
+2025-09-30 14:45:21,364 | INFO | oee.api | /oee/line start | line_id=0 scope=Scope.month -> window 2025-09-01 00:00:00 .. 2025-09-30 14:45:21 include=gauges,linechart
+2025-09-30 14:45:21,364 | INFO | oee.utils | auto-bucket: range_sec=2558721, limit=2000 -> bucket_sec=1320
+2025-09-30 14:45:21,364 | INFO | oee.queries | series:auto gran, window=2558721s, limit=2000 -> bucket_sec=1320
+INFO:     192.168.58.6:1632 - "GET /oee/line/0?scope=month HTTP/1.1" 200 OK
+2025-09-30 14:45:33,920 | INFO | oee.api | /oee/line start | line_id=0 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:45:33 include=gauges,linechart
+2025-09-30 14:45:33,920 | INFO | oee.utils | auto-bucket: range_sec=53133, limit=2000 -> bucket_sec=60
+2025-09-30 14:45:33,920 | INFO | oee.queries | series:auto gran, window=53133s, limit=2000 -> bucket_sec=60
+2025-09-30 14:45:33,920 | INFO | oee.queries | series SQL gran=day
+2025-09-30 14:45:33,936 | INFO | oee.queries | linechart points=370 (before normalize)
+2025-09-30 14:45:33,967 | INFO | oee.queries | CACHE SET key=('oee.v2', 0, 'day') size=370
+INFO:     192.168.58.6:1645 - "GET /oee/line/0?scope=day HTTP/1.1" 200 OK
+2025-09-30 14:45:33,972 | INFO | oee.api | /oee/line start | line_id=0 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:45:33 include=gauges,linechart
+2025-09-30 14:45:33,972 | INFO | oee.utils | auto-bucket: range_sec=53133, limit=2000 -> bucket_sec=60
+2025-09-30 14:45:33,972 | INFO | oee.queries | series:auto gran, window=53133s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1646 - "GET /oee/line/0?scope=day HTTP/1.1" 200 OK
+2025-09-30 14:45:33,977 | INFO | oee.api | /oee/line start | line_id=0 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:45:33 include=gauges,linechart
+2025-09-30 14:45:33,977 | INFO | oee.utils | auto-bucket: range_sec=53133, limit=2000 -> bucket_sec=60
+2025-09-30 14:45:33,977 | INFO | oee.queries | series:auto gran, window=53133s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1645 - "GET /oee/line/0?scope=day HTTP/1.1" 200 OK
+2025-09-30 14:45:33,982 | INFO | oee.api | /oee/line start | line_id=0 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:45:33 include=gauges,linechart
+2025-09-30 14:45:33,982 | INFO | oee.utils | auto-bucket: range_sec=53133, limit=2000 -> bucket_sec=60
+2025-09-30 14:45:33,982 | INFO | oee.queries | series:auto gran, window=53133s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1646 - "GET /oee/line/0?scope=day HTTP/1.1" 200 OK
+2025-09-30 14:45:33,988 | INFO | oee.api | /oee/line start | line_id=0 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:45:33 include=gauges,linechart
+2025-09-30 14:45:33,988 | INFO | oee.utils | auto-bucket: range_sec=53133, limit=2000 -> bucket_sec=60
+2025-09-30 14:45:33,988 | INFO | oee.queries | series:auto gran, window=53133s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1645 - "GET /oee/line/0?scope=day HTTP/1.1" 200 OK
+2025-09-30 14:46:04,544 | INFO | oee.api | /oee/line start | line_id=103 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:46:04 include=gauges,linechart
+2025-09-30 14:46:04,544 | INFO | oee.utils | auto-bucket: range_sec=53164, limit=2000 -> bucket_sec=60
+2025-09-30 14:46:04,544 | INFO | oee.queries | series:auto gran, window=53164s, limit=2000 -> bucket_sec=60
+2025-09-30 14:46:04,544 | INFO | oee.queries | series SQL gran=day
+2025-09-30 14:46:04,561 | INFO | oee.queries | linechart points=370 (before normalize)
+2025-09-30 14:46:04,590 | INFO | oee.queries | CACHE SET key=('oee.v2', 103, 'day') size=370
+INFO:     192.168.58.6:1680 - "GET /oee/line/103?scope=day HTTP/1.1" 200 OK
+2025-09-30 14:46:04,595 | INFO | oee.api | /oee/line start | line_id=103 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:46:04 include=gauges,linechart
+2025-09-30 14:46:04,595 | INFO | oee.utils | auto-bucket: range_sec=53164, limit=2000 -> bucket_sec=60
+2025-09-30 14:46:04,595 | INFO | oee.queries | series:auto gran, window=53164s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1681 - "GET /oee/line/103?scope=day HTTP/1.1" 200 OK
+2025-09-30 14:46:04,600 | INFO | oee.api | /oee/line start | line_id=103 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:46:04 include=gauges,linechart
+2025-09-30 14:46:04,600 | INFO | oee.utils | auto-bucket: range_sec=53164, limit=2000 -> bucket_sec=60
+2025-09-30 14:46:04,600 | INFO | oee.queries | series:auto gran, window=53164s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1680 - "GET /oee/line/103?scope=day HTTP/1.1" 200 OK
+2025-09-30 14:46:04,606 | INFO | oee.api | /oee/line start | line_id=103 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:46:04 include=gauges,linechart
+2025-09-30 14:46:04,606 | INFO | oee.utils | auto-bucket: range_sec=53164, limit=2000 -> bucket_sec=60
+2025-09-30 14:46:04,606 | INFO | oee.queries | series:auto gran, window=53164s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1680 - "GET /oee/line/103?scope=day HTTP/1.1" 200 OK
+2025-09-30 14:46:04,611 | INFO | oee.api | /oee/line start | line_id=103 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:46:04 include=gauges,linechart
+2025-09-30 14:46:04,611 | INFO | oee.utils | auto-bucket: range_sec=53164, limit=2000 -> bucket_sec=60
+2025-09-30 14:46:04,611 | INFO | oee.queries | series:auto gran, window=53164s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1681 - "GET /oee/line/103?scope=day HTTP/1.1" 200 OK
+2025-09-30 14:46:10,293 | INFO | oee.api | /oee/line start | line_id=104 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:46:10 include=gauges,linechart
+2025-09-30 14:46:10,293 | INFO | oee.utils | auto-bucket: range_sec=53170, limit=2000 -> bucket_sec=60
+2025-09-30 14:46:10,293 | INFO | oee.queries | series:auto gran, window=53170s, limit=2000 -> bucket_sec=60
+2025-09-30 14:46:10,293 | INFO | oee.queries | series SQL gran=day
+2025-09-30 14:46:10,311 | INFO | oee.queries | linechart points=370 (before normalize)
+2025-09-30 14:46:10,340 | INFO | oee.queries | CACHE SET key=('oee.v2', 104, 'day') size=370
+INFO:     192.168.58.6:1687 - "GET /oee/line/104?scope=day HTTP/1.1" 200 OK
+2025-09-30 14:46:10,345 | INFO | oee.api | /oee/line start | line_id=104 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:46:10 include=gauges,linechart
+2025-09-30 14:46:10,345 | INFO | oee.utils | auto-bucket: range_sec=53170, limit=2000 -> bucket_sec=60
+2025-09-30 14:46:10,345 | INFO | oee.queries | series:auto gran, window=53170s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1688 - "GET /oee/line/104?scope=day HTTP/1.1" 200 OK
+2025-09-30 14:46:10,350 | INFO | oee.api | /oee/line start | line_id=104 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:46:10 include=gauges,linechart
+2025-09-30 14:46:10,350 | INFO | oee.utils | auto-bucket: range_sec=53170, limit=2000 -> bucket_sec=60
+2025-09-30 14:46:10,350 | INFO | oee.queries | series:auto gran, window=53170s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1687 - "GET /oee/line/104?scope=day HTTP/1.1" 200 OK
+2025-09-30 14:46:10,355 | INFO | oee.api | /oee/line start | line_id=104 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:46:10 include=gauges,linechart
+2025-09-30 14:46:10,355 | INFO | oee.utils | auto-bucket: range_sec=53170, limit=2000 -> bucket_sec=60
+2025-09-30 14:46:10,355 | INFO | oee.queries | series:auto gran, window=53170s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1687 - "GET /oee/line/104?scope=day HTTP/1.1" 200 OK
+2025-09-30 14:46:10,360 | INFO | oee.api | /oee/line start | line_id=104 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:46:10 include=gauges,linechart
+2025-09-30 14:46:10,361 | INFO | oee.utils | auto-bucket: range_sec=53170, limit=2000 -> bucket_sec=60
+2025-09-30 14:46:10,361 | INFO | oee.queries | series:auto gran, window=53170s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1687 - "GET /oee/line/104?scope=day HTTP/1.1" 200 OK
+2025-09-30 14:46:13,044 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:46:13 include=gauges,linechart
+2025-09-30 14:46:13,044 | INFO | oee.utils | auto-bucket: range_sec=53173, limit=2000 -> bucket_sec=60
+2025-09-30 14:46:13,044 | INFO | oee.queries | series:auto gran, window=53173s, limit=2000 -> bucket_sec=60
+2025-09-30 14:46:13,044 | INFO | oee.queries | series SQL gran=day
+2025-09-30 14:46:13,061 | INFO | oee.queries | linechart points=370 (before normalize)
+2025-09-30 14:46:13,090 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'day') size=370
+INFO:     192.168.58.6:1687 - "GET /oee/line/105?scope=day HTTP/1.1" 200 OK
+2025-09-30 14:46:13,095 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:46:13 include=gauges,linechart
+2025-09-30 14:46:13,095 | INFO | oee.utils | auto-bucket: range_sec=53173, limit=2000 -> bucket_sec=60
+2025-09-30 14:46:13,095 | INFO | oee.queries | series:auto gran, window=53173s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1688 - "GET /oee/line/105?scope=day HTTP/1.1" 200 OK
+2025-09-30 14:46:13,100 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:46:13 include=gauges,linechart
+2025-09-30 14:46:13,100 | INFO | oee.utils | auto-bucket: range_sec=53173, limit=2000 -> bucket_sec=60
+2025-09-30 14:46:13,100 | INFO | oee.queries | series:auto gran, window=53173s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1688 - "GET /oee/line/105?scope=day HTTP/1.1" 200 OK
+2025-09-30 14:46:13,105 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:46:13 include=gauges,linechart
+2025-09-30 14:46:13,105 | INFO | oee.utils | auto-bucket: range_sec=53173, limit=2000 -> bucket_sec=60
+2025-09-30 14:46:13,105 | INFO | oee.queries | series:auto gran, window=53173s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1687 - "GET /oee/line/105?scope=day HTTP/1.1" 200 OK
+2025-09-30 14:46:13,110 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:46:13 include=gauges,linechart
+2025-09-30 14:46:13,110 | INFO | oee.utils | auto-bucket: range_sec=53173, limit=2000 -> bucket_sec=60
+2025-09-30 14:46:13,110 | INFO | oee.queries | series:auto gran, window=53173s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1688 - "GET /oee/line/105?scope=day HTTP/1.1" 200 OK
+2025-09-30 14:46:15,982 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.month -> window 2025-09-01 00:00:00 .. 2025-09-30 14:46:15 include=gauges,linechart
+2025-09-30 14:46:15,982 | INFO | oee.utils | auto-bucket: range_sec=2558775, limit=2000 -> bucket_sec=1320
+2025-09-30 14:46:15,982 | INFO | oee.queries | series:auto gran, window=2558775s, limit=2000 -> bucket_sec=1320
+2025-09-30 14:46:15,982 | INFO | oee.queries | series SQL gran=month
+2025-09-30 14:46:16,027 | INFO | oee.queries | linechart points=215 (before normalize)
+2025-09-30 14:46:16,044 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'month') size=215
+INFO:     192.168.58.6:1688 - "GET /oee/line/105?scope=month HTTP/1.1" 200 OK
+2025-09-30 14:46:16,048 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.month -> window 2025-09-01 00:00:00 .. 2025-09-30 14:46:16 include=gauges,linechart
+2025-09-30 14:46:16,048 | INFO | oee.utils | auto-bucket: range_sec=2558776, limit=2000 -> bucket_sec=1320
+2025-09-30 14:46:16,048 | INFO | oee.queries | series:auto gran, window=2558776s, limit=2000 -> bucket_sec=1320
+INFO:     192.168.58.6:1688 - "GET /oee/line/105?scope=month HTTP/1.1" 200 OK
+2025-09-30 14:46:16,051 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.month -> window 2025-09-01 00:00:00 .. 2025-09-30 14:46:16 include=gauges,linechart
+2025-09-30 14:46:16,052 | INFO | oee.utils | auto-bucket: range_sec=2558776, limit=2000 -> bucket_sec=1320
+2025-09-30 14:46:16,052 | INFO | oee.queries | series:auto gran, window=2558776s, limit=2000 -> bucket_sec=1320
+INFO:     192.168.58.6:1687 - "GET /oee/line/105?scope=month HTTP/1.1" 200 OK
+2025-09-30 14:46:16,055 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.month -> window 2025-09-01 00:00:00 .. 2025-09-30 14:46:16 include=gauges,linechart
+2025-09-30 14:46:16,055 | INFO | oee.utils | auto-bucket: range_sec=2558776, limit=2000 -> bucket_sec=1320
+2025-09-30 14:46:16,055 | INFO | oee.queries | series:auto gran, window=2558776s, limit=2000 -> bucket_sec=1320
+INFO:     192.168.58.6:1687 - "GET /oee/line/105?scope=month HTTP/1.1" 200 OK
+2025-09-30 14:46:16,059 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.month -> window 2025-09-01 00:00:00 .. 2025-09-30 14:46:16 include=gauges,linechart
+2025-09-30 14:46:16,059 | INFO | oee.utils | auto-bucket: range_sec=2558776, limit=2000 -> bucket_sec=1320
+2025-09-30 14:46:16,059 | INFO | oee.queries | series:auto gran, window=2558776s, limit=2000 -> bucket_sec=1320
+INFO:     192.168.58.6:1688 - "GET /oee/line/105?scope=month HTTP/1.1" 200 OK
+2025-09-30 14:46:19,857 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.quarter -> window 2025-07-01 00:00:00 .. 2025-09-30 14:46:19 include=gauges,linechart
+2025-09-30 14:46:19,857 | INFO | oee.utils | auto-bucket: range_sec=7915579, limit=2000 -> bucket_sec=3960
+2025-09-30 14:46:19,857 | INFO | oee.queries | series:auto gran, window=7915579s, limit=2000 -> bucket_sec=3960
+2025-09-30 14:46:19,857 | INFO | oee.queries | series SQL gran=quarter
+2025-09-30 14:46:19,901 | INFO | oee.queries | linechart points=75 (before normalize)
+2025-09-30 14:46:19,908 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'quarter') size=75
+INFO:     192.168.58.6:1688 - "GET /oee/line/105?scope=quarter HTTP/1.1" 200 OK
+2025-09-30 14:46:19,911 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.quarter -> window 2025-07-01 00:00:00 .. 2025-09-30 14:46:19 include=gauges,linechart
+2025-09-30 14:46:19,911 | INFO | oee.utils | auto-bucket: range_sec=7915579, limit=2000 -> bucket_sec=3960
+2025-09-30 14:46:19,911 | INFO | oee.queries | series:auto gran, window=7915579s, limit=2000 -> bucket_sec=3960
+INFO:     192.168.58.6:1687 - "GET /oee/line/105?scope=quarter HTTP/1.1" 200 OK
+2025-09-30 14:46:19,912 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.quarter -> window 2025-07-01 00:00:00 .. 2025-09-30 14:46:19 include=gauges,linechart
+2025-09-30 14:46:19,913 | INFO | oee.utils | auto-bucket: range_sec=7915579, limit=2000 -> bucket_sec=3960
+2025-09-30 14:46:19,913 | INFO | oee.queries | series:auto gran, window=7915579s, limit=2000 -> bucket_sec=3960
+INFO:     192.168.58.6:1687 - "GET /oee/line/105?scope=quarter HTTP/1.1" 200 OK
+2025-09-30 14:46:19,914 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.quarter -> window 2025-07-01 00:00:00 .. 2025-09-30 14:46:19 include=gauges,linechart
+2025-09-30 14:46:19,914 | INFO | oee.utils | auto-bucket: range_sec=7915579, limit=2000 -> bucket_sec=3960
+2025-09-30 14:46:19,915 | INFO | oee.queries | series:auto gran, window=7915579s, limit=2000 -> bucket_sec=3960
+INFO:     192.168.58.6:1687 - "GET /oee/line/105?scope=quarter HTTP/1.1" 200 OK
+2025-09-30 14:46:19,916 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.quarter -> window 2025-07-01 00:00:00 .. 2025-09-30 14:46:19 include=gauges,linechart
+2025-09-30 14:46:19,916 | INFO | oee.utils | auto-bucket: range_sec=7915579, limit=2000 -> bucket_sec=3960
+2025-09-30 14:46:19,916 | INFO | oee.queries | series:auto gran, window=7915579s, limit=2000 -> bucket_sec=3960
+INFO:     192.168.58.6:1688 - "GET /oee/line/105?scope=quarter HTTP/1.1" 200 OK
+2025-09-30 14:46:25,983 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.year -> window 2025-01-01 00:00:00 .. 2025-09-30 14:46:25 include=gauges,linechart
+2025-09-30 14:46:25,983 | INFO | oee.utils | auto-bucket: range_sec=23553985, limit=2000 -> bucket_sec=11820
+2025-09-30 14:46:25,983 | INFO | oee.queries | series:auto gran, window=23553985s, limit=2000 -> bucket_sec=11820
+2025-09-30 14:46:25,984 | INFO | oee.queries | series SQL gran=year
+2025-09-30 14:46:26,025 | INFO | oee.queries | linechart points=31 (before normalize)
+2025-09-30 14:46:26,029 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'year') size=31
+INFO:     192.168.58.6:1703 - "GET /oee/line/105?scope=year HTTP/1.1" 200 OK
+2025-09-30 14:46:26,031 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.year -> window 2025-01-01 00:00:00 .. 2025-09-30 14:46:26 include=gauges,linechart
+2025-09-30 14:46:26,031 | INFO | oee.utils | auto-bucket: range_sec=23553986, limit=2000 -> bucket_sec=11820
+2025-09-30 14:46:26,031 | INFO | oee.queries | series:auto gran, window=23553986s, limit=2000 -> bucket_sec=11820
+INFO:     192.168.58.6:1703 - "GET /oee/line/105?scope=year HTTP/1.1" 200 OK
+2025-09-30 14:46:26,032 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.year -> window 2025-01-01 00:00:00 .. 2025-09-30 14:46:26 include=gauges,linechart
+2025-09-30 14:46:26,032 | INFO | oee.utils | auto-bucket: range_sec=23553986, limit=2000 -> bucket_sec=11820
+2025-09-30 14:46:26,032 | INFO | oee.queries | series:auto gran, window=23553986s, limit=2000 -> bucket_sec=11820
+INFO:     192.168.58.6:1704 - "GET /oee/line/105?scope=year HTTP/1.1" 200 OK
+2025-09-30 14:46:26,034 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.year -> window 2025-01-01 00:00:00 .. 2025-09-30 14:46:26 include=gauges,linechart
+2025-09-30 14:46:26,034 | INFO | oee.utils | auto-bucket: range_sec=23553986, limit=2000 -> bucket_sec=11820
+2025-09-30 14:46:26,034 | INFO | oee.queries | series:auto gran, window=23553986s, limit=2000 -> bucket_sec=11820
+INFO:     192.168.58.6:1704 - "GET /oee/line/105?scope=year HTTP/1.1" 200 OK
+2025-09-30 14:46:26,035 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.year -> window 2025-01-01 00:00:00 .. 2025-09-30 14:46:26 include=gauges,linechart
+2025-09-30 14:46:26,035 | INFO | oee.utils | auto-bucket: range_sec=23553986, limit=2000 -> bucket_sec=11820
+2025-09-30 14:46:26,035 | INFO | oee.queries | series:auto gran, window=23553986s, limit=2000 -> bucket_sec=11820
+INFO:     192.168.58.6:1703 - "GET /oee/line/105?scope=year HTTP/1.1" 200 OK
+2025-09-30 14:46:32,732 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.month -> window 2025-09-01 00:00:00 .. 2025-09-30 14:46:32 include=gauges,linechart
+2025-09-30 14:46:32,732 | INFO | oee.utils | auto-bucket: range_sec=2558792, limit=2000 -> bucket_sec=1320
+2025-09-30 14:46:32,732 | INFO | oee.queries | series:auto gran, window=2558792s, limit=2000 -> bucket_sec=1320
+2025-09-30 14:46:32,732 | INFO | oee.queries | series SQL gran=month
+2025-09-30 14:46:32,776 | INFO | oee.queries | linechart points=215 (before normalize)
+2025-09-30 14:46:32,794 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'month') size=215
+INFO:     192.168.58.6:1715 - "GET /oee/line/105?scope=month HTTP/1.1" 200 OK
+2025-09-30 14:46:32,798 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.month -> window 2025-09-01 00:00:00 .. 2025-09-30 14:46:32 include=gauges,linechart
+2025-09-30 14:46:32,798 | INFO | oee.utils | auto-bucket: range_sec=2558792, limit=2000 -> bucket_sec=1320
+2025-09-30 14:46:32,798 | INFO | oee.queries | series:auto gran, window=2558792s, limit=2000 -> bucket_sec=1320
+INFO:     192.168.58.6:1715 - "GET /oee/line/105?scope=month HTTP/1.1" 200 OK
+2025-09-30 14:46:32,801 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.month -> window 2025-09-01 00:00:00 .. 2025-09-30 14:46:32 include=gauges,linechart
+2025-09-30 14:46:32,801 | INFO | oee.utils | auto-bucket: range_sec=2558792, limit=2000 -> bucket_sec=1320
+2025-09-30 14:46:32,801 | INFO | oee.queries | series:auto gran, window=2558792s, limit=2000 -> bucket_sec=1320
+INFO:     192.168.58.6:1716 - "GET /oee/line/105?scope=month HTTP/1.1" 200 OK
+2025-09-30 14:46:32,805 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.month -> window 2025-09-01 00:00:00 .. 2025-09-30 14:46:32 include=gauges,linechart
+2025-09-30 14:46:32,805 | INFO | oee.utils | auto-bucket: range_sec=2558792, limit=2000 -> bucket_sec=1320
+2025-09-30 14:46:32,805 | INFO | oee.queries | series:auto gran, window=2558792s, limit=2000 -> bucket_sec=1320
+INFO:     192.168.58.6:1715 - "GET /oee/line/105?scope=month HTTP/1.1" 200 OK
+2025-09-30 14:46:32,808 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.month -> window 2025-09-01 00:00:00 .. 2025-09-30 14:46:32 include=gauges,linechart
+2025-09-30 14:46:32,808 | INFO | oee.utils | auto-bucket: range_sec=2558792, limit=2000 -> bucket_sec=1320
+2025-09-30 14:46:32,808 | INFO | oee.queries | series:auto gran, window=2558792s, limit=2000 -> bucket_sec=1320
+INFO:     192.168.58.6:1716 - "GET /oee/line/105?scope=month HTTP/1.1" 200 OK
+2025-09-30 14:46:39,418 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.week -> window 2025-09-29 00:00:00 .. 2025-09-30 14:46:39 include=gauges,linechart
+2025-09-30 14:46:39,418 | INFO | oee.utils | auto-bucket: range_sec=139599, limit=2000 -> bucket_sec=120
+2025-09-30 14:46:39,418 | INFO | oee.queries | series:auto gran, window=139599s, limit=2000 -> bucket_sec=120
+2025-09-30 14:46:39,418 | INFO | oee.queries | series SQL gran=week
+2025-09-30 14:46:39,457 | INFO | oee.queries | linechart points=699 (before normalize)
+2025-09-30 14:46:39,510 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'week') size=699
+INFO:     192.168.58.6:1725 - "GET /oee/line/105?scope=week HTTP/1.1" 200 OK
+2025-09-30 14:46:39,519 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.week -> window 2025-09-29 00:00:00 .. 2025-09-30 14:46:39 include=gauges,linechart
+2025-09-30 14:46:39,519 | INFO | oee.utils | auto-bucket: range_sec=139599, limit=2000 -> bucket_sec=120
+2025-09-30 14:46:39,519 | INFO | oee.queries | series:auto gran, window=139599s, limit=2000 -> bucket_sec=120
+INFO:     192.168.58.6:1726 - "GET /oee/line/105?scope=week HTTP/1.1" 200 OK
+2025-09-30 14:46:39,528 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.week -> window 2025-09-29 00:00:00 .. 2025-09-30 14:46:39 include=gauges,linechart
+2025-09-30 14:46:39,528 | INFO | oee.utils | auto-bucket: range_sec=139599, limit=2000 -> bucket_sec=120
+2025-09-30 14:46:39,528 | INFO | oee.queries | series:auto gran, window=139599s, limit=2000 -> bucket_sec=120
+INFO:     192.168.58.6:1725 - "GET /oee/line/105?scope=week HTTP/1.1" 200 OK
+2025-09-30 14:46:39,537 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.week -> window 2025-09-29 00:00:00 .. 2025-09-30 14:46:39 include=gauges,linechart
+2025-09-30 14:46:39,537 | INFO | oee.utils | auto-bucket: range_sec=139599, limit=2000 -> bucket_sec=120
+2025-09-30 14:46:39,537 | INFO | oee.queries | series:auto gran, window=139599s, limit=2000 -> bucket_sec=120
+INFO:     192.168.58.6:1726 - "GET /oee/line/105?scope=week HTTP/1.1" 200 OK
+2025-09-30 14:46:39,546 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.week -> window 2025-09-29 00:00:00 .. 2025-09-30 14:46:39 include=gauges,linechart
+2025-09-30 14:46:39,546 | INFO | oee.utils | auto-bucket: range_sec=139599, limit=2000 -> bucket_sec=120
+2025-09-30 14:46:39,547 | INFO | oee.queries | series:auto gran, window=139599s, limit=2000 -> bucket_sec=120
+INFO:     192.168.58.6:1725 - "GET /oee/line/105?scope=week HTTP/1.1" 200 OK
+2025-09-30 14:46:52,671 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.between -> window 2025-09-25 00:00:00 .. 2025-09-30 08:59:00 include=gauges,linechart
+2025-09-30 14:46:52,671 | INFO | oee.utils | auto-bucket: range_sec=464340, limit=2000 -> bucket_sec=240
+2025-09-30 14:46:52,671 | INFO | oee.queries | series:auto gran, window=464340s, limit=2000 -> bucket_sec=240
+2025-09-30 14:46:52,671 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:46:52,808 | INFO | oee.queries | linechart points=1063 (before normalize)
+2025-09-30 14:46:52,890 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=1063
+INFO:     192.168.58.6:1743 - "GET /oee/line/105?scope=between&from_ts=2025-09-25T00:00&to_ts=2025-09-30T08:59 HTTP/1.1" 200 OK
+2025-09-30 14:46:52,902 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.between -> window 2025-09-25 00:00:00 .. 2025-09-30 08:59:00 include=gauges,linechart
+2025-09-30 14:46:52,903 | INFO | oee.utils | auto-bucket: range_sec=464340, limit=2000 -> bucket_sec=240
+2025-09-30 14:46:52,903 | INFO | oee.queries | series:auto gran, window=464340s, limit=2000 -> bucket_sec=240
+INFO:     192.168.58.6:1744 - "GET /oee/line/105?scope=between&from_ts=2025-09-25T00:00&to_ts=2025-09-30T08:59 HTTP/1.1" 200 OK
+2025-09-30 14:46:52,915 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.between -> window 2025-09-25 00:00:00 .. 2025-09-30 08:59:00 include=gauges,linechart
+2025-09-30 14:46:52,915 | INFO | oee.utils | auto-bucket: range_sec=464340, limit=2000 -> bucket_sec=240
+2025-09-30 14:46:52,915 | INFO | oee.queries | series:auto gran, window=464340s, limit=2000 -> bucket_sec=240
+INFO:     192.168.58.6:1743 - "GET /oee/line/105?scope=between&from_ts=2025-09-25T00:00&to_ts=2025-09-30T08:59 HTTP/1.1" 200 OK
+2025-09-30 14:46:52,930 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.between -> window 2025-09-25 00:00:00 .. 2025-09-30 08:59:00 include=gauges,linechart
+2025-09-30 14:46:52,930 | INFO | oee.utils | auto-bucket: range_sec=464340, limit=2000 -> bucket_sec=240
+2025-09-30 14:46:52,930 | INFO | oee.queries | series:auto gran, window=464340s, limit=2000 -> bucket_sec=240
+INFO:     192.168.58.6:1744 - "GET /oee/line/105?scope=between&from_ts=2025-09-25T00:00&to_ts=2025-09-30T08:59 HTTP/1.1" 200 OK
+2025-09-30 14:46:52,943 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.between -> window 2025-09-25 00:00:00 .. 2025-09-30 08:59:00 include=gauges,linechart
+2025-09-30 14:46:52,943 | INFO | oee.utils | auto-bucket: range_sec=464340, limit=2000 -> bucket_sec=240
+2025-09-30 14:46:52,943 | INFO | oee.queries | series:auto gran, window=464340s, limit=2000 -> bucket_sec=240
+INFO:     192.168.58.6:1743 - "GET /oee/line/105?scope=between&from_ts=2025-09-25T00:00&to_ts=2025-09-30T08:59 HTTP/1.1" 200 OK
+2025-09-30 14:46:59,420 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.between -> window 2025-09-26 00:00:00 .. 2025-09-30 08:59:00 include=gauges,linechart
+2025-09-30 14:46:59,420 | INFO | oee.utils | auto-bucket: range_sec=377940, limit=2000 -> bucket_sec=240
+2025-09-30 14:46:59,421 | INFO | oee.queries | series:auto gran, window=377940s, limit=2000 -> bucket_sec=240
+2025-09-30 14:46:59,421 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:46:59,540 | INFO | oee.queries | linechart points=937 (before normalize)
+2025-09-30 14:46:59,610 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=937
+INFO:     192.168.58.6:1751 - "GET /oee/line/105?scope=between&from_ts=2025-09-26T00:00&to_ts=2025-09-30T08:59 HTTP/1.1" 200 OK
+2025-09-30 14:46:59,621 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.between -> window 2025-09-26 00:00:00 .. 2025-09-30 08:59:00 include=gauges,linechart
+2025-09-30 14:46:59,621 | INFO | oee.utils | auto-bucket: range_sec=377940, limit=2000 -> bucket_sec=240
+2025-09-30 14:46:59,621 | INFO | oee.queries | series:auto gran, window=377940s, limit=2000 -> bucket_sec=240
+INFO:     192.168.58.6:1752 - "GET /oee/line/105?scope=between&from_ts=2025-09-26T00:00&to_ts=2025-09-30T08:59 HTTP/1.1" 200 OK
+2025-09-30 14:46:59,632 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.between -> window 2025-09-26 00:00:00 .. 2025-09-30 08:59:00 include=gauges,linechart
+2025-09-30 14:46:59,632 | INFO | oee.utils | auto-bucket: range_sec=377940, limit=2000 -> bucket_sec=240
+2025-09-30 14:46:59,632 | INFO | oee.queries | series:auto gran, window=377940s, limit=2000 -> bucket_sec=240
+INFO:     192.168.58.6:1751 - "GET /oee/line/105?scope=between&from_ts=2025-09-26T00:00&to_ts=2025-09-30T08:59 HTTP/1.1" 200 OK
+2025-09-30 14:46:59,643 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.between -> window 2025-09-26 00:00:00 .. 2025-09-30 08:59:00 include=gauges,linechart
+2025-09-30 14:46:59,643 | INFO | oee.utils | auto-bucket: range_sec=377940, limit=2000 -> bucket_sec=240
+2025-09-30 14:46:59,643 | INFO | oee.queries | series:auto gran, window=377940s, limit=2000 -> bucket_sec=240
+INFO:     192.168.58.6:1752 - "GET /oee/line/105?scope=between&from_ts=2025-09-26T00:00&to_ts=2025-09-30T08:59 HTTP/1.1" 200 OK
+2025-09-30 14:46:59,654 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.between -> window 2025-09-26 00:00:00 .. 2025-09-30 08:59:00 include=gauges,linechart
+2025-09-30 14:46:59,654 | INFO | oee.utils | auto-bucket: range_sec=377940, limit=2000 -> bucket_sec=240
+2025-09-30 14:46:59,654 | INFO | oee.queries | series:auto gran, window=377940s, limit=2000 -> bucket_sec=240
+INFO:     192.168.58.6:1751 - "GET /oee/line/105?scope=between&from_ts=2025-09-26T00:00&to_ts=2025-09-30T08:59 HTTP/1.1" 200 OK
+2025-09-30 14:47:06,047 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.between -> window 2025-09-27 00:00:00 .. 2025-09-30 08:59:00 include=gauges,linechart
+2025-09-30 14:47:06,047 | INFO | oee.utils | auto-bucket: range_sec=291540, limit=2000 -> bucket_sec=180
+2025-09-30 14:47:06,047 | INFO | oee.queries | series:auto gran, window=291540s, limit=2000 -> bucket_sec=180
+2025-09-30 14:47:06,047 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:47:06,145 | INFO | oee.queries | linechart points=936 (before normalize)
+2025-09-30 14:47:06,216 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=936
+INFO:     192.168.58.6:1759 - "GET /oee/line/105?scope=between&from_ts=2025-09-27T00:00&to_ts=2025-09-30T08:59 HTTP/1.1" 200 OK
+2025-09-30 14:47:06,227 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.between -> window 2025-09-27 00:00:00 .. 2025-09-30 08:59:00 include=gauges,linechart
+2025-09-30 14:47:06,227 | INFO | oee.utils | auto-bucket: range_sec=291540, limit=2000 -> bucket_sec=180
+2025-09-30 14:47:06,227 | INFO | oee.queries | series:auto gran, window=291540s, limit=2000 -> bucket_sec=180
+INFO:     192.168.58.6:1760 - "GET /oee/line/105?scope=between&from_ts=2025-09-27T00:00&to_ts=2025-09-30T08:59 HTTP/1.1" 200 OK
+2025-09-30 14:47:06,239 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.between -> window 2025-09-27 00:00:00 .. 2025-09-30 08:59:00 include=gauges,linechart
+2025-09-30 14:47:06,239 | INFO | oee.utils | auto-bucket: range_sec=291540, limit=2000 -> bucket_sec=180
+2025-09-30 14:47:06,239 | INFO | oee.queries | series:auto gran, window=291540s, limit=2000 -> bucket_sec=180
+INFO:     192.168.58.6:1759 - "GET /oee/line/105?scope=between&from_ts=2025-09-27T00:00&to_ts=2025-09-30T08:59 HTTP/1.1" 200 OK
+2025-09-30 14:47:06,250 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.between -> window 2025-09-27 00:00:00 .. 2025-09-30 08:59:00 include=gauges,linechart
+2025-09-30 14:47:06,250 | INFO | oee.utils | auto-bucket: range_sec=291540, limit=2000 -> bucket_sec=180
+2025-09-30 14:47:06,250 | INFO | oee.queries | series:auto gran, window=291540s, limit=2000 -> bucket_sec=180
+INFO:     192.168.58.6:1760 - "GET /oee/line/105?scope=between&from_ts=2025-09-27T00:00&to_ts=2025-09-30T08:59 HTTP/1.1" 200 OK
+2025-09-30 14:47:06,261 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.between -> window 2025-09-27 00:00:00 .. 2025-09-30 08:59:00 include=gauges,linechart
+2025-09-30 14:47:06,261 | INFO | oee.utils | auto-bucket: range_sec=291540, limit=2000 -> bucket_sec=180
+2025-09-30 14:47:06,261 | INFO | oee.queries | series:auto gran, window=291540s, limit=2000 -> bucket_sec=180
+INFO:     192.168.58.6:1759 - "GET /oee/line/105?scope=between&from_ts=2025-09-27T00:00&to_ts=2025-09-30T08:59 HTTP/1.1" 200 OK
+2025-09-30 14:47:13,547 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.between -> window 2025-09-28 00:00:00 .. 2025-09-30 08:59:00 include=gauges,linechart
+2025-09-30 14:47:13,547 | INFO | oee.utils | auto-bucket: range_sec=205140, limit=2000 -> bucket_sec=120
+2025-09-30 14:47:13,547 | INFO | oee.queries | series:auto gran, window=205140s, limit=2000 -> bucket_sec=120
+2025-09-30 14:47:13,547 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:47:13,714 | INFO | oee.queries | linechart points=951 (before normalize)
+2025-09-30 14:47:13,784 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=951
+INFO:     192.168.58.6:1767 - "GET /oee/line/105?scope=between&from_ts=2025-09-28T00:00&to_ts=2025-09-30T08:59 HTTP/1.1" 200 OK
+2025-09-30 14:47:13,795 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.between -> window 2025-09-28 00:00:00 .. 2025-09-30 08:59:00 include=gauges,linechart
+2025-09-30 14:47:13,795 | INFO | oee.utils | auto-bucket: range_sec=205140, limit=2000 -> bucket_sec=120
+2025-09-30 14:47:13,795 | INFO | oee.queries | series:auto gran, window=205140s, limit=2000 -> bucket_sec=120
+INFO:     192.168.58.6:1768 - "GET /oee/line/105?scope=between&from_ts=2025-09-28T00:00&to_ts=2025-09-30T08:59 HTTP/1.1" 200 OK
+2025-09-30 14:47:13,806 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.between -> window 2025-09-28 00:00:00 .. 2025-09-30 08:59:00 include=gauges,linechart
+2025-09-30 14:47:13,807 | INFO | oee.utils | auto-bucket: range_sec=205140, limit=2000 -> bucket_sec=120
+2025-09-30 14:47:13,807 | INFO | oee.queries | series:auto gran, window=205140s, limit=2000 -> bucket_sec=120
+INFO:     192.168.58.6:1767 - "GET /oee/line/105?scope=between&from_ts=2025-09-28T00:00&to_ts=2025-09-30T08:59 HTTP/1.1" 200 OK
+2025-09-30 14:47:13,818 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.between -> window 2025-09-28 00:00:00 .. 2025-09-30 08:59:00 include=gauges,linechart
+2025-09-30 14:47:13,818 | INFO | oee.utils | auto-bucket: range_sec=205140, limit=2000 -> bucket_sec=120
+2025-09-30 14:47:13,818 | INFO | oee.queries | series:auto gran, window=205140s, limit=2000 -> bucket_sec=120
+INFO:     192.168.58.6:1768 - "GET /oee/line/105?scope=between&from_ts=2025-09-28T00:00&to_ts=2025-09-30T08:59 HTTP/1.1" 200 OK
+2025-09-30 14:47:13,829 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.between -> window 2025-09-28 00:00:00 .. 2025-09-30 08:59:00 include=gauges,linechart
+2025-09-30 14:47:13,829 | INFO | oee.utils | auto-bucket: range_sec=205140, limit=2000 -> bucket_sec=120
+2025-09-30 14:47:13,829 | INFO | oee.queries | series:auto gran, window=205140s, limit=2000 -> bucket_sec=120
+INFO:     192.168.58.6:1767 - "GET /oee/line/105?scope=between&from_ts=2025-09-28T00:00&to_ts=2025-09-30T08:59 HTTP/1.1" 200 OK
+2025-09-30 14:47:22,419 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.between -> window 2025-09-29 00:00:00 .. 2025-09-30 08:59:00 include=gauges,linechart
+2025-09-30 14:47:22,419 | INFO | oee.utils | auto-bucket: range_sec=118740, limit=2000 -> bucket_sec=60
+2025-09-30 14:47:22,419 | INFO | oee.queries | series:auto gran, window=118740s, limit=2000 -> bucket_sec=60
+2025-09-30 14:47:22,419 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:47:22,562 | INFO | oee.queries | linechart points=1049 (before normalize)
+2025-09-30 14:47:22,640 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=1049
+INFO:     192.168.58.6:1776 - "GET /oee/line/105?scope=between&from_ts=2025-09-29T00:00&to_ts=2025-09-30T08:59 HTTP/1.1" 200 OK
+2025-09-30 14:47:22,653 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.between -> window 2025-09-29 00:00:00 .. 2025-09-30 08:59:00 include=gauges,linechart
+2025-09-30 14:47:22,653 | INFO | oee.utils | auto-bucket: range_sec=118740, limit=2000 -> bucket_sec=60
+2025-09-30 14:47:22,653 | INFO | oee.queries | series:auto gran, window=118740s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1777 - "GET /oee/line/105?scope=between&from_ts=2025-09-29T00:00&to_ts=2025-09-30T08:59 HTTP/1.1" 200 OK
+2025-09-30 14:47:22,665 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.between -> window 2025-09-29 00:00:00 .. 2025-09-30 08:59:00 include=gauges,linechart
+2025-09-30 14:47:22,665 | INFO | oee.utils | auto-bucket: range_sec=118740, limit=2000 -> bucket_sec=60
+2025-09-30 14:47:22,665 | INFO | oee.queries | series:auto gran, window=118740s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1776 - "GET /oee/line/105?scope=between&from_ts=2025-09-29T00:00&to_ts=2025-09-30T08:59 HTTP/1.1" 200 OK
+2025-09-30 14:47:22,677 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.between -> window 2025-09-29 00:00:00 .. 2025-09-30 08:59:00 include=gauges,linechart
+2025-09-30 14:47:22,677 | INFO | oee.utils | auto-bucket: range_sec=118740, limit=2000 -> bucket_sec=60
+2025-09-30 14:47:22,677 | INFO | oee.queries | series:auto gran, window=118740s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1777 - "GET /oee/line/105?scope=between&from_ts=2025-09-29T00:00&to_ts=2025-09-30T08:59 HTTP/1.1" 200 OK
+2025-09-30 14:47:22,689 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.between -> window 2025-09-29 00:00:00 .. 2025-09-30 08:59:00 include=gauges,linechart
+2025-09-30 14:47:22,689 | INFO | oee.utils | auto-bucket: range_sec=118740, limit=2000 -> bucket_sec=60
+2025-09-30 14:47:22,689 | INFO | oee.queries | series:auto gran, window=118740s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:1776 - "GET /oee/line/105?scope=between&from_ts=2025-09-29T00:00&to_ts=2025-09-30T08:59 HTTP/1.1" 200 OK
+2025-09-30 14:56:55,617 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:26:55 .. 2025-09-30 14:56:55 include=gauges,linechart
+2025-09-30 14:56:55,618 | INFO | oee.utils | auto-bucket: range_sec=1800, limit=2000 -> bucket_sec=60
+2025-09-30 14:56:55,618 | INFO | oee.queries | series:auto gran, window=1800s, limit=2000 -> bucket_sec=60
+2025-09-30 14:56:55,619 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:56:55,641 | INFO | oee.queries | linechart points=29 (before normalize)
+2025-09-30 14:56:55,646 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=29
+INFO:     192.168.58.6:2392 - "GET /oee/line/105?scope=minute&since_min=30 HTTP/1.1" 200 OK
+2025-09-30 14:56:55,648 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:26:55 .. 2025-09-30 14:56:55 include=gauges,linechart
+2025-09-30 14:56:55,648 | INFO | oee.utils | auto-bucket: range_sec=1800, limit=2000 -> bucket_sec=60
+2025-09-30 14:56:55,648 | INFO | oee.queries | series:auto gran, window=1800s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2392 - "GET /oee/line/105?scope=minute&since_min=30 HTTP/1.1" 200 OK
+2025-09-30 14:56:55,649 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:26:55 .. 2025-09-30 14:56:55 include=gauges,linechart
+2025-09-30 14:56:55,649 | INFO | oee.utils | auto-bucket: range_sec=1800, limit=2000 -> bucket_sec=60
+2025-09-30 14:56:55,649 | INFO | oee.queries | series:auto gran, window=1800s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2392 - "GET /oee/line/105?scope=minute&since_min=30 HTTP/1.1" 200 OK
+2025-09-30 14:56:55,651 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:26:55 .. 2025-09-30 14:56:55 include=gauges,linechart
+2025-09-30 14:56:55,651 | INFO | oee.utils | auto-bucket: range_sec=1800, limit=2000 -> bucket_sec=60
+2025-09-30 14:56:55,651 | INFO | oee.queries | series:auto gran, window=1800s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2392 - "GET /oee/line/105?scope=minute&since_min=30 HTTP/1.1" 200 OK
+2025-09-30 14:56:55,652 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:26:55 .. 2025-09-30 14:56:55 include=gauges,linechart
+2025-09-30 14:56:55,652 | INFO | oee.utils | auto-bucket: range_sec=1800, limit=2000 -> bucket_sec=60
+2025-09-30 14:56:55,652 | INFO | oee.queries | series:auto gran, window=1800s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2392 - "GET /oee/line/105?scope=minute&since_min=30 HTTP/1.1" 200 OK
+2025-09-30 14:57:01,731 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:57:01 include=gauges,linechart
+2025-09-30 14:57:01,731 | INFO | oee.utils | auto-bucket: range_sec=53821, limit=2000 -> bucket_sec=60
+2025-09-30 14:57:01,731 | INFO | oee.queries | series:auto gran, window=53821s, limit=2000 -> bucket_sec=60
+2025-09-30 14:57:01,731 | INFO | oee.queries | series SQL gran=day
+2025-09-30 14:57:01,747 | INFO | oee.queries | linechart points=381 (before normalize)
+2025-09-30 14:57:01,777 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'day') size=381
+INFO:     192.168.58.6:2399 - "GET /oee/line/105?scope=day HTTP/1.1" 200 OK
+2025-09-30 14:57:01,783 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:57:01 include=gauges,linechart
+2025-09-30 14:57:01,783 | INFO | oee.utils | auto-bucket: range_sec=53821, limit=2000 -> bucket_sec=60
+2025-09-30 14:57:01,783 | INFO | oee.queries | series:auto gran, window=53821s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2399 - "GET /oee/line/105?scope=day HTTP/1.1" 200 OK
+2025-09-30 14:57:01,788 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:57:01 include=gauges,linechart
+2025-09-30 14:57:01,788 | INFO | oee.utils | auto-bucket: range_sec=53821, limit=2000 -> bucket_sec=60
+2025-09-30 14:57:01,788 | INFO | oee.queries | series:auto gran, window=53821s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2399 - "GET /oee/line/105?scope=day HTTP/1.1" 200 OK
+2025-09-30 14:57:01,793 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:57:01 include=gauges,linechart
+2025-09-30 14:57:01,793 | INFO | oee.utils | auto-bucket: range_sec=53821, limit=2000 -> bucket_sec=60
+2025-09-30 14:57:01,793 | INFO | oee.queries | series:auto gran, window=53821s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2400 - "GET /oee/line/105?scope=day HTTP/1.1" 200 OK
+2025-09-30 14:57:01,799 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.day -> window 2025-09-30 00:00:00 .. 2025-09-30 14:57:01 include=gauges,linechart
+2025-09-30 14:57:01,799 | INFO | oee.utils | auto-bucket: range_sec=53821, limit=2000 -> bucket_sec=60
+2025-09-30 14:57:01,799 | INFO | oee.queries | series:auto gran, window=53821s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2399 - "GET /oee/line/105?scope=day HTTP/1.1" 200 OK
+2025-09-30 14:57:06,297 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.week -> window 2025-09-29 00:00:00 .. 2025-09-30 14:57:06 include=gauges,linechart
+2025-09-30 14:57:06,297 | INFO | oee.utils | auto-bucket: range_sec=140226, limit=2000 -> bucket_sec=120
+2025-09-30 14:57:06,297 | INFO | oee.queries | series:auto gran, window=140226s, limit=2000 -> bucket_sec=120
+2025-09-30 14:57:06,297 | INFO | oee.queries | series SQL gran=week
+2025-09-30 14:57:06,327 | INFO | oee.queries | linechart points=704 (before normalize)
+2025-09-30 14:57:06,379 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'week') size=704
+INFO:     192.168.58.6:2399 - "GET /oee/line/105?scope=week HTTP/1.1" 200 OK
+2025-09-30 14:57:06,388 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.week -> window 2025-09-29 00:00:00 .. 2025-09-30 14:57:06 include=gauges,linechart
+2025-09-30 14:57:06,388 | INFO | oee.utils | auto-bucket: range_sec=140226, limit=2000 -> bucket_sec=120
+2025-09-30 14:57:06,388 | INFO | oee.queries | series:auto gran, window=140226s, limit=2000 -> bucket_sec=120
+INFO:     192.168.58.6:2400 - "GET /oee/line/105?scope=week HTTP/1.1" 200 OK
+2025-09-30 14:57:06,397 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.week -> window 2025-09-29 00:00:00 .. 2025-09-30 14:57:06 include=gauges,linechart
+2025-09-30 14:57:06,397 | INFO | oee.utils | auto-bucket: range_sec=140226, limit=2000 -> bucket_sec=120
+2025-09-30 14:57:06,397 | INFO | oee.queries | series:auto gran, window=140226s, limit=2000 -> bucket_sec=120
+INFO:     192.168.58.6:2399 - "GET /oee/line/105?scope=week HTTP/1.1" 200 OK
+2025-09-30 14:57:06,407 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.week -> window 2025-09-29 00:00:00 .. 2025-09-30 14:57:06 include=gauges,linechart
+2025-09-30 14:57:06,407 | INFO | oee.utils | auto-bucket: range_sec=140226, limit=2000 -> bucket_sec=120
+2025-09-30 14:57:06,407 | INFO | oee.queries | series:auto gran, window=140226s, limit=2000 -> bucket_sec=120
+INFO:     192.168.58.6:2400 - "GET /oee/line/105?scope=week HTTP/1.1" 200 OK
+2025-09-30 14:57:06,416 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.week -> window 2025-09-29 00:00:00 .. 2025-09-30 14:57:06 include=gauges,linechart
+2025-09-30 14:57:06,416 | INFO | oee.utils | auto-bucket: range_sec=140226, limit=2000 -> bucket_sec=120
+2025-09-30 14:57:06,416 | INFO | oee.queries | series:auto gran, window=140226s, limit=2000 -> bucket_sec=120
+INFO:     192.168.58.6:2399 - "GET /oee/line/105?scope=week HTTP/1.1" 200 OK
+2025-09-30 14:57:11,358 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.week -> window 2025-09-29 00:00:00 .. 2025-09-30 14:57:11 include=gauges,linechart
+2025-09-30 14:57:11,358 | INFO | oee.utils | auto-bucket: range_sec=140231, limit=2000 -> bucket_sec=120
+2025-09-30 14:57:11,358 | INFO | oee.queries | series:auto gran, window=140231s, limit=2000 -> bucket_sec=120
+2025-09-30 14:57:11,358 | INFO | oee.queries | series SQL gran=week
+2025-09-30 14:57:11,383 | INFO | oee.queries | linechart points=347 (before normalize)
+2025-09-30 14:57:11,412 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'week') size=347
+INFO:     192.168.58.6:2399 - "GET /oee/line/105?scope=week&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:57:11,417 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.week -> window 2025-09-29 00:00:00 .. 2025-09-30 14:57:11 include=gauges,linechart
+2025-09-30 14:57:11,417 | INFO | oee.utils | auto-bucket: range_sec=140231, limit=2000 -> bucket_sec=120
+2025-09-30 14:57:11,417 | INFO | oee.queries | series:auto gran, window=140231s, limit=2000 -> bucket_sec=120
+INFO:     192.168.58.6:2409 - "GET /oee/line/105?scope=week&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:57:11,423 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.week -> window 2025-09-29 00:00:00 .. 2025-09-30 14:57:11 include=gauges,linechart
+2025-09-30 14:57:11,423 | INFO | oee.utils | auto-bucket: range_sec=140231, limit=2000 -> bucket_sec=120
+2025-09-30 14:57:11,423 | INFO | oee.queries | series:auto gran, window=140231s, limit=2000 -> bucket_sec=120
+INFO:     192.168.58.6:2399 - "GET /oee/line/105?scope=week&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:57:11,428 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.week -> window 2025-09-29 00:00:00 .. 2025-09-30 14:57:11 include=gauges,linechart
+2025-09-30 14:57:11,428 | INFO | oee.utils | auto-bucket: range_sec=140231, limit=2000 -> bucket_sec=120
+2025-09-30 14:57:11,428 | INFO | oee.queries | series:auto gran, window=140231s, limit=2000 -> bucket_sec=120
+INFO:     192.168.58.6:2409 - "GET /oee/line/105?scope=week&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:57:11,433 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.week -> window 2025-09-29 00:00:00 .. 2025-09-30 14:57:11 include=gauges,linechart
+2025-09-30 14:57:11,433 | INFO | oee.utils | auto-bucket: range_sec=140231, limit=2000 -> bucket_sec=120
+2025-09-30 14:57:11,433 | INFO | oee.queries | series:auto gran, window=140231s, limit=2000 -> bucket_sec=120
+INFO:     192.168.58.6:2399 - "GET /oee/line/105?scope=week&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:57:16,668 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.month -> window 2025-09-01 00:00:00 .. 2025-09-30 14:57:16 include=gauges,linechart
+2025-09-30 14:57:16,668 | INFO | oee.utils | auto-bucket: range_sec=2559436, limit=2000 -> bucket_sec=1320
+2025-09-30 14:57:16,668 | INFO | oee.queries | series:auto gran, window=2559436s, limit=2000 -> bucket_sec=1320
+2025-09-30 14:57:16,668 | INFO | oee.queries | series SQL gran=month
+2025-09-30 14:57:16,707 | INFO | oee.queries | linechart points=80 (before normalize)
+2025-09-30 14:57:16,715 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'month') size=80
+INFO:     192.168.58.6:2414 - "GET /oee/line/105?scope=month&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:57:16,717 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.month -> window 2025-09-01 00:00:00 .. 2025-09-30 14:57:16 include=gauges,linechart
+2025-09-30 14:57:16,717 | INFO | oee.utils | auto-bucket: range_sec=2559436, limit=2000 -> bucket_sec=1320
+2025-09-30 14:57:16,717 | INFO | oee.queries | series:auto gran, window=2559436s, limit=2000 -> bucket_sec=1320
+INFO:     192.168.58.6:2414 - "GET /oee/line/105?scope=month&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:57:16,719 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.month -> window 2025-09-01 00:00:00 .. 2025-09-30 14:57:16 include=gauges,linechart
+2025-09-30 14:57:16,719 | INFO | oee.utils | auto-bucket: range_sec=2559436, limit=2000 -> bucket_sec=1320
+2025-09-30 14:57:16,719 | INFO | oee.queries | series:auto gran, window=2559436s, limit=2000 -> bucket_sec=1320
+INFO:     192.168.58.6:2414 - "GET /oee/line/105?scope=month&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:57:16,721 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.month -> window 2025-09-01 00:00:00 .. 2025-09-30 14:57:16 include=gauges,linechart
+2025-09-30 14:57:16,721 | INFO | oee.utils | auto-bucket: range_sec=2559436, limit=2000 -> bucket_sec=1320
+2025-09-30 14:57:16,721 | INFO | oee.queries | series:auto gran, window=2559436s, limit=2000 -> bucket_sec=1320
+INFO:     192.168.58.6:2414 - "GET /oee/line/105?scope=month&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:57:16,724 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.month -> window 2025-09-01 00:00:00 .. 2025-09-30 14:57:16 include=gauges,linechart
+2025-09-30 14:57:16,724 | INFO | oee.utils | auto-bucket: range_sec=2559436, limit=2000 -> bucket_sec=1320
+2025-09-30 14:57:16,725 | INFO | oee.queries | series:auto gran, window=2559436s, limit=2000 -> bucket_sec=1320
+INFO:     192.168.58.6:2415 - "GET /oee/line/105?scope=month&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:57:21,295 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.quarter -> window 2025-07-01 00:00:00 .. 2025-09-30 14:57:21 include=gauges,linechart
+2025-09-30 14:57:21,295 | INFO | oee.utils | auto-bucket: range_sec=7916241, limit=2000 -> bucket_sec=3960
+2025-09-30 14:57:21,295 | INFO | oee.queries | series:auto gran, window=7916241s, limit=2000 -> bucket_sec=3960
+2025-09-30 14:57:21,295 | INFO | oee.queries | series SQL gran=quarter
+2025-09-30 14:57:21,333 | INFO | oee.queries | linechart points=30 (before normalize)
+2025-09-30 14:57:21,337 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'quarter') size=30
+INFO:     192.168.58.6:2415 - "GET /oee/line/105?scope=quarter&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:57:21,339 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.quarter -> window 2025-07-01 00:00:00 .. 2025-09-30 14:57:21 include=gauges,linechart
+2025-09-30 14:57:21,339 | INFO | oee.utils | auto-bucket: range_sec=7916241, limit=2000 -> bucket_sec=3960
+2025-09-30 14:57:21,339 | INFO | oee.queries | series:auto gran, window=7916241s, limit=2000 -> bucket_sec=3960
+INFO:     192.168.58.6:2414 - "GET /oee/line/105?scope=quarter&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:57:21,340 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.quarter -> window 2025-07-01 00:00:00 .. 2025-09-30 14:57:21 include=gauges,linechart
+2025-09-30 14:57:21,340 | INFO | oee.utils | auto-bucket: range_sec=7916241, limit=2000 -> bucket_sec=3960
+2025-09-30 14:57:21,340 | INFO | oee.queries | series:auto gran, window=7916241s, limit=2000 -> bucket_sec=3960
+INFO:     192.168.58.6:2414 - "GET /oee/line/105?scope=quarter&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:57:21,342 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.quarter -> window 2025-07-01 00:00:00 .. 2025-09-30 14:57:21 include=gauges,linechart
+2025-09-30 14:57:21,342 | INFO | oee.utils | auto-bucket: range_sec=7916241, limit=2000 -> bucket_sec=3960
+2025-09-30 14:57:21,342 | INFO | oee.queries | series:auto gran, window=7916241s, limit=2000 -> bucket_sec=3960
+INFO:     192.168.58.6:2414 - "GET /oee/line/105?scope=quarter&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:57:21,344 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.quarter -> window 2025-07-01 00:00:00 .. 2025-09-30 14:57:21 include=gauges,linechart
+2025-09-30 14:57:21,344 | INFO | oee.utils | auto-bucket: range_sec=7916241, limit=2000 -> bucket_sec=3960
+2025-09-30 14:57:21,344 | INFO | oee.queries | series:auto gran, window=7916241s, limit=2000 -> bucket_sec=3960
+INFO:     192.168.58.6:2415 - "GET /oee/line/105?scope=quarter&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:57:27,608 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.year -> window 2025-01-01 00:00:00 .. 2025-09-30 14:57:27 include=gauges,linechart
+2025-09-30 14:57:27,608 | INFO | oee.utils | auto-bucket: range_sec=23554647, limit=2000 -> bucket_sec=11820
+2025-09-30 14:57:27,609 | INFO | oee.queries | series:auto gran, window=23554647s, limit=2000 -> bucket_sec=11820
+2025-09-30 14:57:27,609 | INFO | oee.queries | series SQL gran=year
+2025-09-30 14:57:27,646 | INFO | oee.queries | linechart points=15 (before normalize)
+2025-09-30 14:57:27,649 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'year') size=15
+INFO:     192.168.58.6:2429 - "GET /oee/line/105?scope=year&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:57:27,650 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.year -> window 2025-01-01 00:00:00 .. 2025-09-30 14:57:27 include=gauges,linechart
+2025-09-30 14:57:27,650 | INFO | oee.utils | auto-bucket: range_sec=23554647, limit=2000 -> bucket_sec=11820
+2025-09-30 14:57:27,650 | INFO | oee.queries | series:auto gran, window=23554647s, limit=2000 -> bucket_sec=11820
+INFO:     192.168.58.6:2429 - "GET /oee/line/105?scope=year&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:57:27,652 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.year -> window 2025-01-01 00:00:00 .. 2025-09-30 14:57:27 include=gauges,linechart
+2025-09-30 14:57:27,652 | INFO | oee.utils | auto-bucket: range_sec=23554647, limit=2000 -> bucket_sec=11820
+2025-09-30 14:57:27,652 | INFO | oee.queries | series:auto gran, window=23554647s, limit=2000 -> bucket_sec=11820
+INFO:     192.168.58.6:2429 - "GET /oee/line/105?scope=year&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:57:27,653 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.year -> window 2025-01-01 00:00:00 .. 2025-09-30 14:57:27 include=gauges,linechart
+2025-09-30 14:57:27,653 | INFO | oee.utils | auto-bucket: range_sec=23554647, limit=2000 -> bucket_sec=11820
+2025-09-30 14:57:27,653 | INFO | oee.queries | series:auto gran, window=23554647s, limit=2000 -> bucket_sec=11820
+INFO:     192.168.58.6:2429 - "GET /oee/line/105?scope=year&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:57:27,654 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.year -> window 2025-01-01 00:00:00 .. 2025-09-30 14:57:27 include=gauges,linechart
+2025-09-30 14:57:27,655 | INFO | oee.utils | auto-bucket: range_sec=23554647, limit=2000 -> bucket_sec=11820
+2025-09-30 14:57:27,655 | INFO | oee.queries | series:auto gran, window=23554647s, limit=2000 -> bucket_sec=11820
+INFO:     192.168.58.6:2429 - "GET /oee/line/105?scope=year&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:57:40,233 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:27:40 .. 2025-09-30 14:57:40 include=gauges,linechart
+2025-09-30 14:57:40,233 | INFO | oee.utils | auto-bucket: range_sec=1800, limit=2000 -> bucket_sec=60
+2025-09-30 14:57:40,233 | INFO | oee.queries | series:auto gran, window=1800s, limit=2000 -> bucket_sec=60
+2025-09-30 14:57:40,233 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:57:40,238 | INFO | oee.queries | linechart points=0 (before normalize)
+2025-09-30 14:57:40,239 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=0
+INFO:     192.168.58.6:2447 - "GET /oee/line/105?scope=minute&since_min=30&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:57:40,240 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:27:40 .. 2025-09-30 14:57:40 include=gauges,linechart
+2025-09-30 14:57:40,240 | INFO | oee.utils | auto-bucket: range_sec=1800, limit=2000 -> bucket_sec=60
+2025-09-30 14:57:40,240 | INFO | oee.queries | series:auto gran, window=1800s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2447 - "GET /oee/line/105?scope=minute&since_min=30&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:57:40,241 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:27:40 .. 2025-09-30 14:57:40 include=gauges,linechart
+2025-09-30 14:57:40,241 | INFO | oee.utils | auto-bucket: range_sec=1800, limit=2000 -> bucket_sec=60
+2025-09-30 14:57:40,241 | INFO | oee.queries | series:auto gran, window=1800s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2448 - "GET /oee/line/105?scope=minute&since_min=30&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:57:40,242 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:27:40 .. 2025-09-30 14:57:40 include=gauges,linechart
+2025-09-30 14:57:40,242 | INFO | oee.utils | auto-bucket: range_sec=1800, limit=2000 -> bucket_sec=60
+2025-09-30 14:57:40,242 | INFO | oee.queries | series:auto gran, window=1800s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2447 - "GET /oee/line/105?scope=minute&since_min=30&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:57:40,243 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:27:40 .. 2025-09-30 14:57:40 include=gauges,linechart
+2025-09-30 14:57:40,243 | INFO | oee.utils | auto-bucket: range_sec=1800, limit=2000 -> bucket_sec=60
+2025-09-30 14:57:40,243 | INFO | oee.queries | series:auto gran, window=1800s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2448 - "GET /oee/line/105?scope=minute&since_min=30&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:00,734 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 10:47:00 .. 2025-09-30 14:58:00 include=gauges,linechart
+2025-09-30 14:58:00,734 | INFO | oee.utils | auto-bucket: range_sec=15060, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:00,734 | INFO | oee.queries | series:auto gran, window=15060s, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:00,734 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:58:00,766 | INFO | oee.queries | linechart points=194 (before normalize)
+2025-09-30 14:58:00,783 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=194
+INFO:     192.168.58.6:2482 - "GET /oee/line/105?scope=minute&since_min=251&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:00,786 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 10:47:00 .. 2025-09-30 14:58:00 include=gauges,linechart
+2025-09-30 14:58:00,786 | INFO | oee.utils | auto-bucket: range_sec=15060, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:00,786 | INFO | oee.queries | series:auto gran, window=15060s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2482 - "GET /oee/line/105?scope=minute&since_min=251&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:00,790 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 10:47:00 .. 2025-09-30 14:58:00 include=gauges,linechart
+2025-09-30 14:58:00,790 | INFO | oee.utils | auto-bucket: range_sec=15060, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:00,790 | INFO | oee.queries | series:auto gran, window=15060s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2483 - "GET /oee/line/105?scope=minute&since_min=251&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:00,793 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 10:47:00 .. 2025-09-30 14:58:00 include=gauges,linechart
+2025-09-30 14:58:00,793 | INFO | oee.utils | auto-bucket: range_sec=15060, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:00,793 | INFO | oee.queries | series:auto gran, window=15060s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2482 - "GET /oee/line/105?scope=minute&since_min=251&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:00,797 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 10:47:00 .. 2025-09-30 14:58:00 include=gauges,linechart
+2025-09-30 14:58:00,797 | INFO | oee.utils | auto-bucket: range_sec=15060, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:00,797 | INFO | oee.queries | series:auto gran, window=15060s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2482 - "GET /oee/line/105?scope=minute&since_min=251&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:12,109 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 12:28:12 .. 2025-09-30 14:58:12 include=gauges,linechart
+2025-09-30 14:58:12,109 | INFO | oee.utils | auto-bucket: range_sec=9000, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:12,109 | INFO | oee.queries | series:auto gran, window=9000s, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:12,109 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:58:12,128 | INFO | oee.queries | linechart points=92 (before normalize)
+2025-09-30 14:58:12,137 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=92
+INFO:     192.168.58.6:2494 - "GET /oee/line/105?scope=minute&since_min=150&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:12,139 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 12:28:12 .. 2025-09-30 14:58:12 include=gauges,linechart
+2025-09-30 14:58:12,139 | INFO | oee.utils | auto-bucket: range_sec=9000, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:12,139 | INFO | oee.queries | series:auto gran, window=9000s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2494 - "GET /oee/line/105?scope=minute&since_min=150&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:12,141 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 12:28:12 .. 2025-09-30 14:58:12 include=gauges,linechart
+2025-09-30 14:58:12,141 | INFO | oee.utils | auto-bucket: range_sec=9000, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:12,141 | INFO | oee.queries | series:auto gran, window=9000s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2494 - "GET /oee/line/105?scope=minute&since_min=150&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:12,143 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 12:28:12 .. 2025-09-30 14:58:12 include=gauges,linechart
+2025-09-30 14:58:12,143 | INFO | oee.utils | auto-bucket: range_sec=9000, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:12,143 | INFO | oee.queries | series:auto gran, window=9000s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2494 - "GET /oee/line/105?scope=minute&since_min=150&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:12,146 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 12:28:12 .. 2025-09-30 14:58:12 include=gauges,linechart
+2025-09-30 14:58:12,146 | INFO | oee.utils | auto-bucket: range_sec=9000, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:12,146 | INFO | oee.queries | series:auto gran, window=9000s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2494 - "GET /oee/line/105?scope=minute&since_min=150&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:17,858 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:28:17 .. 2025-09-30 14:58:17 include=gauges,linechart
+2025-09-30 14:58:17,859 | INFO | oee.utils | auto-bucket: range_sec=1800, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:17,859 | INFO | oee.queries | series:auto gran, window=1800s, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:17,859 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:58:17,864 | INFO | oee.queries | linechart points=0 (before normalize)
+2025-09-30 14:58:17,864 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=0
+INFO:     192.168.58.6:2500 - "GET /oee/line/105?scope=minute&since_min=30&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:17,866 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:28:17 .. 2025-09-30 14:58:17 include=gauges,linechart
+2025-09-30 14:58:17,866 | INFO | oee.utils | auto-bucket: range_sec=1800, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:17,866 | INFO | oee.queries | series:auto gran, window=1800s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2500 - "GET /oee/line/105?scope=minute&since_min=30&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:17,866 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:28:17 .. 2025-09-30 14:58:17 include=gauges,linechart
+2025-09-30 14:58:17,866 | INFO | oee.utils | auto-bucket: range_sec=1800, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:17,866 | INFO | oee.queries | series:auto gran, window=1800s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2501 - "GET /oee/line/105?scope=minute&since_min=30&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:17,867 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:28:17 .. 2025-09-30 14:58:17 include=gauges,linechart
+2025-09-30 14:58:17,867 | INFO | oee.utils | auto-bucket: range_sec=1800, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:17,867 | INFO | oee.queries | series:auto gran, window=1800s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2500 - "GET /oee/line/105?scope=minute&since_min=30&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:17,868 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:28:17 .. 2025-09-30 14:58:17 include=gauges,linechart
+2025-09-30 14:58:17,868 | INFO | oee.utils | auto-bucket: range_sec=1800, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:17,868 | INFO | oee.queries | series:auto gran, window=1800s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2501 - "GET /oee/line/105?scope=minute&since_min=30&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:23,044 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:18:23 .. 2025-09-30 14:58:23 include=gauges,linechart
+2025-09-30 14:58:23,044 | INFO | oee.utils | auto-bucket: range_sec=2400, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:23,044 | INFO | oee.queries | series:auto gran, window=2400s, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:23,044 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:58:23,049 | INFO | oee.queries | linechart points=0 (before normalize)
+2025-09-30 14:58:23,050 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=0
+INFO:     192.168.58.6:2506 - "GET /oee/line/105?scope=minute&since_min=40&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:23,051 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:18:23 .. 2025-09-30 14:58:23 include=gauges,linechart
+2025-09-30 14:58:23,051 | INFO | oee.utils | auto-bucket: range_sec=2400, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:23,051 | INFO | oee.queries | series:auto gran, window=2400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2506 - "GET /oee/line/105?scope=minute&since_min=40&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:23,052 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:18:23 .. 2025-09-30 14:58:23 include=gauges,linechart
+2025-09-30 14:58:23,052 | INFO | oee.utils | auto-bucket: range_sec=2400, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:23,052 | INFO | oee.queries | series:auto gran, window=2400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2507 - "GET /oee/line/105?scope=minute&since_min=40&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:23,053 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:18:23 .. 2025-09-30 14:58:23 include=gauges,linechart
+2025-09-30 14:58:23,053 | INFO | oee.utils | auto-bucket: range_sec=2400, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:23,053 | INFO | oee.queries | series:auto gran, window=2400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2506 - "GET /oee/line/105?scope=minute&since_min=40&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:23,054 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:18:23 .. 2025-09-30 14:58:23 include=gauges,linechart
+2025-09-30 14:58:23,054 | INFO | oee.utils | auto-bucket: range_sec=2400, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:23,054 | INFO | oee.queries | series:auto gran, window=2400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2507 - "GET /oee/line/105?scope=minute&since_min=40&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:30,108 | INFO | oee.api | /oee/line start | line_id=103 scope=Scope.minute -> window 2025-09-30 14:18:30 .. 2025-09-30 14:58:30 include=gauges,linechart
+2025-09-30 14:58:30,108 | INFO | oee.utils | auto-bucket: range_sec=2400, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:30,108 | INFO | oee.queries | series:auto gran, window=2400s, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:30,108 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:58:30,113 | INFO | oee.queries | linechart points=0 (before normalize)
+2025-09-30 14:58:30,113 | INFO | oee.queries | CACHE SET key=('oee.v2', 103, 'min') size=0
+INFO:     192.168.58.6:2514 - "GET /oee/line/103?scope=minute&since_min=40&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:30,114 | INFO | oee.api | /oee/line start | line_id=103 scope=Scope.minute -> window 2025-09-30 14:18:30 .. 2025-09-30 14:58:30 include=gauges,linechart
+2025-09-30 14:58:30,114 | INFO | oee.utils | auto-bucket: range_sec=2400, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:30,114 | INFO | oee.queries | series:auto gran, window=2400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2514 - "GET /oee/line/103?scope=minute&since_min=40&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:30,115 | INFO | oee.api | /oee/line start | line_id=103 scope=Scope.minute -> window 2025-09-30 14:18:30 .. 2025-09-30 14:58:30 include=gauges,linechart
+2025-09-30 14:58:30,115 | INFO | oee.utils | auto-bucket: range_sec=2400, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:30,115 | INFO | oee.queries | series:auto gran, window=2400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2515 - "GET /oee/line/103?scope=minute&since_min=40&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:30,116 | INFO | oee.api | /oee/line start | line_id=103 scope=Scope.minute -> window 2025-09-30 14:18:30 .. 2025-09-30 14:58:30 include=gauges,linechart
+2025-09-30 14:58:30,116 | INFO | oee.utils | auto-bucket: range_sec=2400, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:30,116 | INFO | oee.queries | series:auto gran, window=2400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2514 - "GET /oee/line/103?scope=minute&since_min=40&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:30,117 | INFO | oee.api | /oee/line start | line_id=103 scope=Scope.minute -> window 2025-09-30 14:18:30 .. 2025-09-30 14:58:30 include=gauges,linechart
+2025-09-30 14:58:30,117 | INFO | oee.utils | auto-bucket: range_sec=2400, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:30,117 | INFO | oee.queries | series:auto gran, window=2400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2515 - "GET /oee/line/103?scope=minute&since_min=40&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:33,856 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:18:33 .. 2025-09-30 14:58:33 include=gauges,linechart
+2025-09-30 14:58:33,856 | INFO | oee.utils | auto-bucket: range_sec=2400, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:33,856 | INFO | oee.queries | series:auto gran, window=2400s, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:33,856 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:58:33,861 | INFO | oee.queries | linechart points=0 (before normalize)
+2025-09-30 14:58:33,862 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=0
+INFO:     192.168.58.6:2515 - "GET /oee/line/105?scope=minute&since_min=40&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:33,863 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:18:33 .. 2025-09-30 14:58:33 include=gauges,linechart
+2025-09-30 14:58:33,863 | INFO | oee.utils | auto-bucket: range_sec=2400, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:33,863 | INFO | oee.queries | series:auto gran, window=2400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2514 - "GET /oee/line/105?scope=minute&since_min=40&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:33,864 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:18:33 .. 2025-09-30 14:58:33 include=gauges,linechart
+2025-09-30 14:58:33,864 | INFO | oee.utils | auto-bucket: range_sec=2400, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:33,864 | INFO | oee.queries | series:auto gran, window=2400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2515 - "GET /oee/line/105?scope=minute&since_min=40&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:33,864 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:18:33 .. 2025-09-30 14:58:33 include=gauges,linechart
+2025-09-30 14:58:33,864 | INFO | oee.utils | auto-bucket: range_sec=2400, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:33,864 | INFO | oee.queries | series:auto gran, window=2400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2514 - "GET /oee/line/105?scope=minute&since_min=40&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:33,865 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:18:33 .. 2025-09-30 14:58:33 include=gauges,linechart
+2025-09-30 14:58:33,865 | INFO | oee.utils | auto-bucket: range_sec=2400, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:33,865 | INFO | oee.queries | series:auto gran, window=2400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2515 - "GET /oee/line/105?scope=minute&since_min=40&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:58:54,587 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:28:54 .. 2025-09-30 14:58:54 include=gauges,linechart,summaries
+2025-09-30 14:58:54,587 | INFO | oee.utils | auto-bucket: range_sec=1800, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:54,587 | INFO | oee.queries | series:auto gran, window=1800s, limit=2000 -> bucket_sec=60
+2025-09-30 14:58:54,587 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:58:54,599 | INFO | oee.queries | linechart points=29 (before normalize)
+2025-09-30 14:58:54,608 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=29
+INFO:     127.0.0.1:2553 - "GET /oee/line/105?scope=minute&since_min=30&from_ts=2025-09-26%2000%3A00%3A00&to_ts=2025-09-29%2000%3A00%3A00&include=gauges%2Clinechart%2Csummaries HTTP/1.1" 200 OK
+2025-09-30 14:59:34,857 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:19:34 .. 2025-09-30 14:59:34 include=gauges,linechart
+2025-09-30 14:59:34,857 | INFO | oee.utils | auto-bucket: range_sec=2400, limit=2000 -> bucket_sec=60
+2025-09-30 14:59:34,857 | INFO | oee.queries | series:auto gran, window=2400s, limit=2000 -> bucket_sec=60
+2025-09-30 14:59:34,857 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:59:34,862 | INFO | oee.queries | linechart points=0 (before normalize)
+2025-09-30 14:59:34,862 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=0
+INFO:     192.168.58.6:2590 - "GET /oee/line/105?scope=minute&since_min=40&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:59:34,863 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:19:34 .. 2025-09-30 14:59:34 include=gauges,linechart
+2025-09-30 14:59:34,863 | INFO | oee.utils | auto-bucket: range_sec=2400, limit=2000 -> bucket_sec=60
+2025-09-30 14:59:34,863 | INFO | oee.queries | series:auto gran, window=2400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2590 - "GET /oee/line/105?scope=minute&since_min=40&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:59:34,864 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:19:34 .. 2025-09-30 14:59:34 include=gauges,linechart
+2025-09-30 14:59:34,864 | INFO | oee.utils | auto-bucket: range_sec=2400, limit=2000 -> bucket_sec=60
+2025-09-30 14:59:34,864 | INFO | oee.queries | series:auto gran, window=2400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2590 - "GET /oee/line/105?scope=minute&since_min=40&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:59:34,865 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:19:34 .. 2025-09-30 14:59:34 include=gauges,linechart
+2025-09-30 14:59:34,865 | INFO | oee.utils | auto-bucket: range_sec=2400, limit=2000 -> bucket_sec=60
+2025-09-30 14:59:34,865 | INFO | oee.queries | series:auto gran, window=2400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2591 - "GET /oee/line/105?scope=minute&since_min=40&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:59:34,866 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:19:34 .. 2025-09-30 14:59:34 include=gauges,linechart
+2025-09-30 14:59:34,866 | INFO | oee.utils | auto-bucket: range_sec=2400, limit=2000 -> bucket_sec=60
+2025-09-30 14:59:34,866 | INFO | oee.queries | series:auto gran, window=2400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2590 - "GET /oee/line/105?scope=minute&since_min=40&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:59:45,421 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:19:45 .. 2025-09-30 14:59:45 include=gauges,linechart
+2025-09-30 14:59:45,421 | INFO | oee.utils | auto-bucket: range_sec=2400, limit=2000 -> bucket_sec=60
+2025-09-30 14:59:45,421 | INFO | oee.queries | series:auto gran, window=2400s, limit=2000 -> bucket_sec=60
+2025-09-30 14:59:45,421 | INFO | oee.queries | series SQL gran=min
+2025-09-30 14:59:45,426 | INFO | oee.queries | linechart points=0 (before normalize)
+2025-09-30 14:59:45,426 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=0
+INFO:     192.168.58.6:2605 - "GET /oee/line/105?scope=minute&since_min=40&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:59:45,427 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:19:45 .. 2025-09-30 14:59:45 include=gauges,linechart
+2025-09-30 14:59:45,427 | INFO | oee.utils | auto-bucket: range_sec=2400, limit=2000 -> bucket_sec=60
+2025-09-30 14:59:45,428 | INFO | oee.queries | series:auto gran, window=2400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2605 - "GET /oee/line/105?scope=minute&since_min=40&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:59:45,428 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:19:45 .. 2025-09-30 14:59:45 include=gauges,linechart
+2025-09-30 14:59:45,428 | INFO | oee.utils | auto-bucket: range_sec=2400, limit=2000 -> bucket_sec=60
+2025-09-30 14:59:45,428 | INFO | oee.queries | series:auto gran, window=2400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2606 - "GET /oee/line/105?scope=minute&since_min=40&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:59:45,429 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:19:45 .. 2025-09-30 14:59:45 include=gauges,linechart
+2025-09-30 14:59:45,429 | INFO | oee.utils | auto-bucket: range_sec=2400, limit=2000 -> bucket_sec=60
+2025-09-30 14:59:45,429 | INFO | oee.queries | series:auto gran, window=2400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2605 - "GET /oee/line/105?scope=minute&since_min=40&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 14:59:45,430 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:19:45 .. 2025-09-30 14:59:45 include=gauges,linechart
+2025-09-30 14:59:45,430 | INFO | oee.utils | auto-bucket: range_sec=2400, limit=2000 -> bucket_sec=60
+2025-09-30 14:59:45,430 | INFO | oee.queries | series:auto gran, window=2400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2606 - "GET /oee/line/105?scope=minute&since_min=40&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 15:00:02,296 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:20:02 .. 2025-09-30 15:00:02 include=gauges,linechart
+2025-09-30 15:00:02,296 | INFO | oee.utils | auto-bucket: range_sec=2400, limit=2000 -> bucket_sec=60
+2025-09-30 15:00:02,296 | INFO | oee.queries | series:auto gran, window=2400s, limit=2000 -> bucket_sec=60
+2025-09-30 15:00:02,296 | INFO | oee.queries | series SQL gran=min
+2025-09-30 15:00:02,301 | INFO | oee.queries | linechart points=0 (before normalize)
+2025-09-30 15:00:02,301 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=0
+INFO:     192.168.58.6:2628 - "GET /oee/line/105?scope=minute&since_min=40&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 15:00:02,303 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:20:02 .. 2025-09-30 15:00:02 include=gauges,linechart
+2025-09-30 15:00:02,303 | INFO | oee.utils | auto-bucket: range_sec=2400, limit=2000 -> bucket_sec=60
+2025-09-30 15:00:02,303 | INFO | oee.queries | series:auto gran, window=2400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2628 - "GET /oee/line/105?scope=minute&since_min=40&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 15:00:02,304 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:20:02 .. 2025-09-30 15:00:02 include=gauges,linechart
+2025-09-30 15:00:02,304 | INFO | oee.utils | auto-bucket: range_sec=2400, limit=2000 -> bucket_sec=60
+2025-09-30 15:00:02,304 | INFO | oee.queries | series:auto gran, window=2400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2628 - "GET /oee/line/105?scope=minute&since_min=40&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 15:00:02,305 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:20:02 .. 2025-09-30 15:00:02 include=gauges,linechart
+2025-09-30 15:00:02,305 | INFO | oee.utils | auto-bucket: range_sec=2400, limit=2000 -> bucket_sec=60
+2025-09-30 15:00:02,305 | INFO | oee.queries | series:auto gran, window=2400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2628 - "GET /oee/line/105?scope=minute&since_min=40&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 15:00:02,305 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:20:02 .. 2025-09-30 15:00:02 include=gauges,linechart
+2025-09-30 15:00:02,305 | INFO | oee.utils | auto-bucket: range_sec=2400, limit=2000 -> bucket_sec=60
+2025-09-30 15:00:02,305 | INFO | oee.queries | series:auto gran, window=2400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2629 - "GET /oee/line/105?scope=minute&since_min=40&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 15:00:10,606 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:00:10 .. 2025-09-30 15:00:10 include=gauges,linechart
+2025-09-30 15:00:10,606 | INFO | oee.utils | auto-bucket: range_sec=3600, limit=2000 -> bucket_sec=60
+2025-09-30 15:00:10,606 | INFO | oee.queries | series:auto gran, window=3600s, limit=2000 -> bucket_sec=60
+2025-09-30 15:00:10,606 | INFO | oee.queries | series SQL gran=min
+2025-09-30 15:00:10,611 | INFO | oee.queries | linechart points=0 (before normalize)
+2025-09-30 15:00:10,612 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=0
+INFO:     192.168.58.6:2637 - "GET /oee/line/105?scope=minute&since_min=60&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 15:00:10,613 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:00:10 .. 2025-09-30 15:00:10 include=gauges,linechart
+2025-09-30 15:00:10,613 | INFO | oee.utils | auto-bucket: range_sec=3600, limit=2000 -> bucket_sec=60
+2025-09-30 15:00:10,613 | INFO | oee.queries | series:auto gran, window=3600s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2637 - "GET /oee/line/105?scope=minute&since_min=60&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 15:00:10,614 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:00:10 .. 2025-09-30 15:00:10 include=gauges,linechart
+2025-09-30 15:00:10,614 | INFO | oee.utils | auto-bucket: range_sec=3600, limit=2000 -> bucket_sec=60
+2025-09-30 15:00:10,614 | INFO | oee.queries | series:auto gran, window=3600s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2638 - "GET /oee/line/105?scope=minute&since_min=60&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 15:00:10,615 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:00:10 .. 2025-09-30 15:00:10 include=gauges,linechart
+2025-09-30 15:00:10,615 | INFO | oee.utils | auto-bucket: range_sec=3600, limit=2000 -> bucket_sec=60
+2025-09-30 15:00:10,615 | INFO | oee.queries | series:auto gran, window=3600s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2638 - "GET /oee/line/105?scope=minute&since_min=60&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 15:00:10,616 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 14:00:10 .. 2025-09-30 15:00:10 include=gauges,linechart
+2025-09-30 15:00:10,616 | INFO | oee.utils | auto-bucket: range_sec=3600, limit=2000 -> bucket_sec=60
+2025-09-30 15:00:10,616 | INFO | oee.queries | series:auto gran, window=3600s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2637 - "GET /oee/line/105?scope=minute&since_min=60&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 15:00:16,045 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 13:40:16 .. 2025-09-30 15:00:16 include=gauges,linechart
+2025-09-30 15:00:16,045 | INFO | oee.utils | auto-bucket: range_sec=4800, limit=2000 -> bucket_sec=60
+2025-09-30 15:00:16,045 | INFO | oee.queries | series:auto gran, window=4800s, limit=2000 -> bucket_sec=60
+2025-09-30 15:00:16,045 | INFO | oee.queries | series SQL gran=min
+2025-09-30 15:00:16,055 | INFO | oee.queries | linechart points=20 (before normalize)
+2025-09-30 15:00:16,059 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=20
+INFO:     192.168.58.6:2644 - "GET /oee/line/105?scope=minute&since_min=80&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 15:00:16,060 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 13:40:16 .. 2025-09-30 15:00:16 include=gauges,linechart
+2025-09-30 15:00:16,060 | INFO | oee.utils | auto-bucket: range_sec=4800, limit=2000 -> bucket_sec=60
+2025-09-30 15:00:16,060 | INFO | oee.queries | series:auto gran, window=4800s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2644 - "GET /oee/line/105?scope=minute&since_min=80&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 15:00:16,062 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 13:40:16 .. 2025-09-30 15:00:16 include=gauges,linechart
+2025-09-30 15:00:16,062 | INFO | oee.utils | auto-bucket: range_sec=4800, limit=2000 -> bucket_sec=60
+2025-09-30 15:00:16,062 | INFO | oee.queries | series:auto gran, window=4800s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2645 - "GET /oee/line/105?scope=minute&since_min=80&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 15:00:16,063 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 13:40:16 .. 2025-09-30 15:00:16 include=gauges,linechart
+2025-09-30 15:00:16,063 | INFO | oee.utils | auto-bucket: range_sec=4800, limit=2000 -> bucket_sec=60
+2025-09-30 15:00:16,063 | INFO | oee.queries | series:auto gran, window=4800s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2644 - "GET /oee/line/105?scope=minute&since_min=80&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 15:00:16,065 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 13:40:16 .. 2025-09-30 15:00:16 include=gauges,linechart
+2025-09-30 15:00:16,065 | INFO | oee.utils | auto-bucket: range_sec=4800, limit=2000 -> bucket_sec=60
+2025-09-30 15:00:16,065 | INFO | oee.queries | series:auto gran, window=4800s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:2645 - "GET /oee/line/105?scope=minute&since_min=80&shift_no=1 HTTP/1.1" 200 OK
+2025-09-30 15:16:19,065 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 11:16:19 .. 2025-09-30 15:16:19 include=gauges,linechart
+2025-09-30 15:16:19,065 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 15:16:19,065 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+2025-09-30 15:16:19,065 | INFO | oee.queries | series SQL gran=min
+2025-09-30 15:16:19,124 | INFO | oee.queries | linechart points=235 (before normalize)
+2025-09-30 15:16:19,152 | INFO | oee.queries | CACHE SET key=('oee.v2', 105, 'min') size=235
+INFO:     192.168.58.6:3586 - "GET /oee/line/105?scope=minute&since_min=240 HTTP/1.1" 200 OK
+2025-09-30 15:16:19,159 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 11:16:19 .. 2025-09-30 15:16:19 include=gauges,linechart
+2025-09-30 15:16:19,159 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 15:16:19,159 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:3586 - "GET /oee/line/105?scope=minute&since_min=240 HTTP/1.1" 200 OK
+2025-09-30 15:16:19,164 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 11:16:19 .. 2025-09-30 15:16:19 include=gauges,linechart
+2025-09-30 15:16:19,164 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 15:16:19,164 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:3588 - "GET /oee/line/105?scope=minute&since_min=240 HTTP/1.1" 200 OK
+2025-09-30 15:16:19,169 | INFO | oee.api | /oee/line start | line_id=105 scope=Scope.minute -> window 2025-09-30 11:16:19 .. 2025-09-30 15:16:19 include=gauges,linechart
+2025-09-30 15:16:19,169 | INFO | oee.utils | auto-bucket: range_sec=14400, limit=2000 -> bucket_sec=60
+2025-09-30 15:16:19,169 | INFO | oee.queries | series:auto gran, window=14400s, limit=2000 -> bucket_sec=60
+INFO:     192.168.58.6:3586 - "GET /oee/line/105?scope=minute&since_min=240 HTTP/1.1" 200 OK
+==== OEE API start Tue 09/30/2025 15:52:54.30 ====
